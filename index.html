@@ -1,0 +1,1079 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HZ D'Kayangan Homestay — Residensi Adelia 3, Bangi Avenue</title>
+<meta name="description" content="Kediaman 3 bilik tidur di Residensi Adelia 3, Bangi Avenue. RM250 semalam, kolam renang, gym, parkir aras 6. Tempah melalui WhatsApp 012-387 4004.">
+<meta name="theme-color" content="#0b1a3e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap">
+<style>
+/* =========================================================================
+   HZ D'Kayangan Homestay — public main page mockup (one file, BM only).
+   Identity from the logo: midnight navy, brushed gold, a crowned roof and a
+   flowing script. Structure follows the Laman Haji Pa / Villa HARS public
+   pages: Utama, Tentang, Kediaman, Galeri, Kemudahan, Kadar, Peraturan,
+   Tempah, Lokasi & Arah, Ulasan, Footer.
+   ========================================================================= */
+:root {
+  --navy-950: #060f27;
+  --navy-900: #0b1a3e;
+  --navy-800: #12275a;
+  --navy-700: #1c3770;
+  --gold: #c9a14a;
+  --gold-light: #ecd391;
+  --gold-deep: #94701f;
+  --gold-text: #8a6a22;          /* gold that passes contrast on ivory */
+  --gold-metal: linear-gradient(120deg, #8f6a22 0%, #e9cf8b 32%, #c49a43 52%, #f4e3a8 72%, #a67c2e 100%);
+  --ivory: #fbf8f1;
+  --sand: #f3ecdd;
+  --raised: #fffdf8;
+  --line: #e6dbc3;
+  --ink: #141c33;
+  --muted: #5a6074;
+  --on-navy: #f4efe2;
+  --on-navy-muted: #b7bfd3;
+  --ok: #2f6b4a;
+  --booked-bg: #f1e4e0;
+  --booked-fg: #93392a;
+  --display: 'Cormorant Garamond', Georgia, serif;
+  --script: 'Pinyon Script', 'Snell Roundhand', cursive;
+  --sans: 'Jost', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px;
+  --shadow: 0 24px 60px -28px rgba(6, 15, 39, 0.45);
+}
+* { box-sizing: border-box; }
+html { font-variant-numeric: lining-nums; scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ivory); color: var(--ink); font: 400 16px/1.7 var(--sans); overflow-x: hidden; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: 16px; top: -60px; z-index: 90; padding: 10px 16px; border-radius: 10px; background: var(--gold); color: var(--navy-950); font-weight: 600; }
+.skip:focus { top: 12px; }
+.wrap { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px); }
+.section { padding: clamp(76px, 11vw, 140px) 0; }
+.ico { width: 24px; height: 24px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- type ---------- */
+.eyebrow { display: flex; align-items: center; gap: 12px; margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.26em; text-transform: uppercase; color: var(--gold-text); }
+.eyebrow::before { content: ""; width: 34px; height: 1px; background: currentColor; opacity: 0.7; }
+.eyebrow .no { font-family: var(--display); font-size: 15px; letter-spacing: 0.08em; }
+.on-navy .eyebrow { color: var(--gold-light); }
+.h2 { margin: 16px 0 0; font: 600 clamp(36px, 5.2vw, 60px)/1.04 var(--display); letter-spacing: -0.01em; color: var(--navy-900); }
+.h2 em, .h1 em { font-family: var(--script); font-style: normal; font-weight: 400; letter-spacing: 0; background: var(--gold-metal); -webkit-background-clip: text; background-clip: text; color: transparent; padding: 0 0.12em 0 0.04em; }
+.h2 em { font-size: 1.12em; line-height: 0.9; }
+.on-navy .h2 { color: var(--on-navy); }
+.lead { margin: 20px 0 0; max-width: 60ch; color: var(--muted); font-size: 17px; }
+.on-navy .lead { color: var(--on-navy-muted); }
+.head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 20px 40px; }
+
+/* ---------- buttons ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 26px; border-radius: 999px; border: 1px solid transparent; font-weight: 600; font-size: 15px; letter-spacing: 0.02em; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s, background 0.2s; white-space: nowrap; }
+.btn:hover { transform: translateY(-1px); }
+.btn .ico { width: 20px; height: 20px; }
+.btn-gold { background: var(--gold-metal); background-size: 160% 100%; color: var(--navy-950); box-shadow: 0 10px 26px -12px rgba(201, 161, 74, 0.8); }
+.btn-gold:hover { background-position: 100% 0; }
+.btn-navy { background: var(--navy-900); color: var(--on-navy); }
+.btn-ghost { border-color: rgba(236, 211, 145, 0.55); color: var(--on-navy); background: rgba(255, 255, 255, 0.04); }
+.btn-line { border-color: var(--line); color: var(--navy-900); background: var(--raised); }
+.btn[aria-disabled="true"] { opacity: 0.45; pointer-events: none; box-shadow: none; }
+
+/* ---------- ornament ---------- */
+.ornament { display: flex; align-items: center; justify-content: center; gap: 14px; color: var(--gold); }
+.ornament::before, .ornament::after { content: ""; height: 1px; width: min(120px, 22vw); background: linear-gradient(90deg, transparent, currentColor); }
+.ornament::after { transform: scaleX(-1); }
+.ornament svg { width: 30px; height: 20px; }
+svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- header ---------- */
+.hdr { position: fixed; inset: 0 0 auto; z-index: 60; padding-top: env(safe-area-inset-top); color: var(--on-navy); transition: background 0.35s, box-shadow 0.35s; }
+.hdr.solid { background: rgba(11, 26, 62, 0.94); backdrop-filter: blur(12px); box-shadow: 0 1px 0 rgba(236, 211, 145, 0.18); }
+.hdr-row { display: flex; align-items: center; gap: 20px; height: 84px; }
+.brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.brand img { width: 52px; height: 52px; border-radius: 12px; border: 1px solid rgba(236, 211, 145, 0.35); }
+.brand-name { display: flex; flex-direction: column; line-height: 1; }
+.brand-name b { font: 400 28px/1 var(--script); background: var(--gold-metal); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: 4px; }
+.brand-name small { margin-top: 5px; font-size: 10px; font-weight: 600; letter-spacing: 0.42em; color: var(--gold-light); }
+.nav { display: none; margin: 0 auto; gap: 28px; font-size: 14px; font-weight: 500; letter-spacing: 0.02em; }
+.nav a { position: relative; padding: 6px 0; opacity: 0.88; }
+.nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--gold); transform: scaleX(0); transition: transform 0.25s; }
+.nav a:hover { opacity: 1; }
+.nav a:hover::after { transform: scaleX(1); }
+.tools { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+.hdr-cta { display: none; min-height: 44px; padding: 0 20px; font-size: 14px; }
+.iconbtn { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(236, 211, 145, 0.35); background: transparent; cursor: pointer; color: inherit; }
+.iconbtn .ico { width: 22px; height: 22px; }
+
+/* drawer */
+.drawer { position: fixed; inset: 0; z-index: 80; display: none; }
+.drawer.open { display: block; }
+.drawer-bg { position: absolute; inset: 0; background: rgba(6, 15, 39, 0.55); }
+.drawer-panel { position: absolute; top: 0; right: 0; bottom: 0; width: min(360px, 88vw); display: flex; flex-direction: column; padding: calc(22px + env(safe-area-inset-top)) 26px calc(26px + env(safe-area-inset-bottom)); background: var(--navy-900); color: var(--on-navy); overflow-y: auto; }
+.drawer-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+.drawer a.dl { display: flex; align-items: baseline; gap: 14px; padding: 12px 0; border-bottom: 1px solid rgba(236, 211, 145, 0.16); font: 500 26px/1.2 var(--display); }
+.drawer a.dl span { font: 500 13px/1 var(--sans); color: var(--gold-light); letter-spacing: 0.1em; }
+.drawer .btn { margin-top: auto; }
+.drawer-gap { height: 24px; }
+
+/* ---------- hero ---------- */
+.hero { position: relative; overflow: hidden; background: radial-gradient(120% 90% at 85% 10%, #1d3a78 0%, var(--navy-900) 45%, var(--navy-950) 100%); color: var(--on-navy); padding: calc(84px + env(safe-area-inset-top) + 28px) 0 0; }
+.hero::before { content: ""; position: absolute; inset: 0; opacity: 0.07; background-image: radial-gradient(circle at 1px 1px, var(--gold-light) 1px, transparent 1.4px); background-size: 26px 26px; pointer-events: none; }
+.hero-grid { position: relative; display: grid; gap: 44px; align-items: center; padding-bottom: 56px; }
+.hero-kicker { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(236, 211, 145, 0.35); font-size: 12px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-light); }
+.hero-kicker .ico { width: 16px; height: 16px; }
+.h1 { margin: 22px 0 0; font: 600 clamp(46px, 8.4vw, 92px)/0.98 var(--display); letter-spacing: -0.015em; }
+.h1 em { display: inline-block; font-size: 1.18em; line-height: 0.85; margin-top: 0.08em; }
+.hero-tag { max-width: 46ch; margin: 24px 0 30px; color: var(--on-navy-muted); font-size: clamp(16px, 1.6vw, 18.5px); }
+.ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero-price { display: flex; align-items: center; gap: 14px; margin-top: 30px; color: var(--on-navy-muted); font-size: 14px; }
+.hero-price b { font: 600 34px/1 var(--display); color: var(--gold-light); }
+.hero-price i { width: 1px; height: 34px; background: rgba(236, 211, 145, 0.3); }
+.arch { position: relative; justify-self: center; width: min(100%, 440px); }
+.arch-pic { position: relative; aspect-ratio: 4 / 5; border-radius: 220px 220px 18px 18px; overflow: hidden; border: 1px solid rgba(236, 211, 145, 0.5); box-shadow: 0 40px 90px -40px rgba(0, 0, 0, 0.8); }
+.arch-pic img { width: 100%; height: 100%; object-fit: cover; object-position: 40% 50%; }
+.arch::before { content: ""; position: absolute; inset: -14px; border-radius: 234px 234px 26px 26px; border: 1px solid rgba(236, 211, 145, 0.28); pointer-events: none; }
+.crown { position: absolute; left: 50%; top: -34px; width: 58px; transform: translateX(-50%); color: var(--gold); }
+.arch-badge { position: absolute; left: -10px; bottom: 34px; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 16px; background: rgba(6, 15, 39, 0.82); backdrop-filter: blur(8px); border: 1px solid rgba(236, 211, 145, 0.3); }
+.arch-badge b { display: block; font: 600 22px/1 var(--display); color: var(--gold-light); }
+.arch-badge small { font-size: 12px; color: var(--on-navy-muted); }
+.arch-badge .ico { width: 30px; height: 30px; color: var(--gold); }
+.hero-facts { position: relative; display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid rgba(236, 211, 145, 0.18); }
+.fact { display: flex; align-items: center; gap: 14px; padding: 22px 8px; }
+.fact + .fact { border-left: 1px solid rgba(236, 211, 145, 0.18); padding-left: 16px; }
+.fact:nth-child(3) { border-left: 0; padding-left: 8px; border-top: 1px solid rgba(236, 211, 145, 0.18); }
+.fact:nth-child(4) { border-top: 1px solid rgba(236, 211, 145, 0.18); }
+.fact .ico { width: 30px; height: 30px; color: var(--gold); }
+.fact b { display: block; font: 600 20px/1.1 var(--display); color: var(--on-navy); }
+.fact small { font-size: 12.5px; color: var(--on-navy-muted); line-height: 1.35; display: block; }
+
+/* ---------- about ---------- */
+.about-grid { display: grid; gap: 56px; align-items: center; }
+.about-pics { position: relative; padding: 0 0 60px 0; }
+.about-main { aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.about-main img, .about-sub img { width: 100%; height: 100%; object-fit: cover; }
+.about-sub { position: absolute; right: -6px; bottom: 0; width: 46%; aspect-ratio: 1; border-radius: var(--radius); overflow: hidden; border: 6px solid var(--ivory); box-shadow: var(--shadow); }
+.about-sig { margin: 26px 0 0; font: 400 34px/1 var(--script); color: var(--gold-text); }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 34px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.stat { padding: 20px 6px; text-align: center; }
+.stat + .stat { border-left: 1px solid var(--line); }
+.stat b { display: block; font: 600 40px/1 var(--display); color: var(--navy-900); }
+.stat span { font-size: 12.5px; color: var(--muted); letter-spacing: 0.04em; }
+
+/* ---------- rooms ---------- */
+.rooms { background: var(--sand); }
+.room-grid { display: grid; gap: 22px; margin-top: 48px; }
+.room { display: flex; flex-direction: column; border-radius: var(--radius); overflow: hidden; background: var(--raised); border: 1px solid var(--line); }
+.room-pic { aspect-ratio: 16 / 10; overflow: hidden; }
+.room-pic img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
+.room:hover .room-pic img { transform: scale(1.04); }
+.room-body { padding: 24px 24px 26px; }
+.room-no { font: 500 15px/1 var(--display); color: var(--gold-text); letter-spacing: 0.1em; }
+.room h3 { margin: 8px 0 0; font: 600 28px/1.1 var(--display); color: var(--navy-900); }
+.room p { margin: 8px 0 0; color: var(--muted); font-size: 15px; }
+.ticks { display: grid; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; font-size: 14.5px; }
+.ticks li { display: flex; gap: 10px; align-items: flex-start; }
+.ticks li::before { content: ""; flex-shrink: 0; width: 7px; height: 7px; margin-top: 9px; transform: rotate(45deg); background: var(--gold); }
+.room-wide { display: grid; }
+.room-wide .room-body { padding: clamp(26px, 4vw, 44px); }
+.kit { display: grid; grid-template-columns: 1fr; gap: 6px 28px; }
+.sleep { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.chip { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--ivory); font-size: 13.5px; color: var(--navy-900); }
+.chip .ico { width: 18px; height: 18px; color: var(--gold-text); }
+
+/* ---------- gallery ---------- */
+.filters { display: flex; gap: 8px; margin-top: 30px; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; }
+.filters::-webkit-scrollbar { display: none; }
+.filter { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--raised); color: var(--navy-900); font-size: 14px; font-weight: 500; cursor: pointer; white-space: nowrap; }
+.filter[aria-pressed="true"] { background: var(--navy-900); border-color: var(--navy-900); color: var(--on-navy); }
+.bento { display: grid; grid-template-columns: repeat(2, 1fr); grid-auto-rows: 170px; gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
+.bento li { position: relative; border-radius: 14px; overflow: hidden; }
+.bento li.big { grid-column: span 2; grid-row: span 2; }
+.bento li[hidden] { display: none; }
+.bento button { display: block; width: 100%; height: 100%; padding: 0; border: 0; cursor: zoom-in; background: var(--sand); }
+.bento img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
+.bento button:hover img { transform: scale(1.04); }
+.bento .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 14px 10px; background: linear-gradient(transparent, rgba(6, 15, 39, 0.75)); color: #fff; font-size: 13px; font-weight: 500; text-align: left; pointer-events: none; }
+.bento .cap span { color: var(--gold-light); margin-right: 8px; font-family: var(--display); }
+.gal-note { margin: 14px 0 0; font-size: 13px; color: var(--muted); }
+.lightbox { position: fixed; inset: 0; z-index: 95; display: none; align-items: center; justify-content: center; padding: 70px 16px; background: rgba(6, 15, 39, 0.94); }
+.lightbox.open { display: flex; }
+.lightbox img { max-height: 100%; border-radius: 12px; }
+.lightbox .iconbtn { position: absolute; top: calc(16px + env(safe-area-inset-top)); right: 16px; color: var(--on-navy); }
+.lb-cap { position: absolute; left: 0; right: 0; bottom: calc(20px + env(safe-area-inset-bottom)); text-align: center; color: var(--on-navy); font-size: 14px; }
+
+/* ---------- facilities ---------- */
+.amen { background: var(--navy-900); color: var(--on-navy); position: relative; overflow: hidden; }
+.amen::before { content: ""; position: absolute; inset: 0; opacity: 0.06; background-image: radial-gradient(circle at 1px 1px, var(--gold-light) 1px, transparent 1.4px); background-size: 26px 26px; }
+.amen .wrap { position: relative; }
+.amen-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; margin-top: 48px; background: rgba(236, 211, 145, 0.16); border: 1px solid rgba(236, 211, 145, 0.16); border-radius: var(--radius); overflow: hidden; }
+.amen-item { display: flex; flex-direction: column; gap: 14px; padding: 24px 18px; background: var(--navy-900); }
+.amen-item .ico { width: 34px; height: 34px; color: var(--gold); }
+.amen-item b { font: 600 21px/1.15 var(--display); color: var(--on-navy); }
+.amen-item small { margin-top: -8px; font-size: 13px; color: var(--on-navy-muted); }
+.inroom { display: grid; gap: 14px; margin-top: 18px; }
+.inroom-card { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 14px; border: 1px solid rgba(236, 211, 145, 0.2); background: rgba(255, 255, 255, 0.03); }
+.inroom-card .ico { width: 26px; height: 26px; color: var(--gold-light); }
+.inroom-card span { font-size: 14.5px; }
+
+/* ---------- rates ---------- */
+.rate-grid { display: grid; gap: 22px; margin-top: 48px; }
+.rate-card { position: relative; padding: clamp(28px, 4vw, 44px); border-radius: 24px; background: var(--navy-900); color: var(--on-navy); overflow: hidden; }
+.rate-card::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; border: 1px solid rgba(236, 211, 145, 0.25); box-shadow: 0 0 0 30px rgba(236, 211, 145, 0.04); }
+.rate-card .eyebrow { color: var(--gold-light); }
+.price { display: flex; align-items: baseline; gap: 10px; margin-top: 18px; }
+.price small { font: 500 22px/1 var(--display); color: var(--gold-light); }
+.price b { font: 600 clamp(72px, 11vw, 104px)/0.9 var(--display); background: var(--gold-metal); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.price span { color: var(--on-navy-muted); }
+.rate-days { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
+.rate-days li { padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(236, 211, 145, 0.28); font-size: 12.5px; color: var(--on-navy); }
+.promo { display: flex; gap: 14px; align-items: center; margin-top: 24px; padding: 16px 18px; border-radius: 14px; background: rgba(236, 211, 145, 0.1); border: 1px dashed rgba(236, 211, 145, 0.45); }
+.promo .ico { width: 30px; height: 30px; color: var(--gold-light); }
+.promo b { display: block; color: var(--gold-light); font-weight: 600; }
+.promo span { font-size: 14px; color: var(--on-navy-muted); }
+.rate-card .btn { margin-top: 26px; width: 100%; }
+.terms { display: grid; gap: 14px; }
+.term { display: flex; gap: 16px; align-items: flex-start; padding: 20px 22px; border-radius: var(--radius); background: var(--raised); border: 1px solid var(--line); }
+.term .ico { width: 30px; height: 30px; color: var(--gold-text); margin-top: 2px; }
+.term h3 { margin: 0; font: 600 21px/1.2 var(--display); color: var(--navy-900); }
+.term p { margin: 4px 0 0; font-size: 14.5px; color: var(--muted); }
+.term b { color: var(--navy-900); font-weight: 600; }
+
+/* ---------- rules ---------- */
+.rules { background: var(--sand); }
+.times { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 44px; }
+.time { padding: 24px 20px; border-radius: var(--radius); background: var(--raised); border: 1px solid var(--line); text-align: center; }
+.time small { display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-text); }
+.time b { display: block; margin-top: 8px; font: 600 clamp(44px, 7vw, 64px)/1 var(--display); color: var(--navy-900); }
+.time span { font-size: 14px; color: var(--muted); }
+.rule-grid { display: grid; gap: 22px; margin-top: 22px; }
+.panel { padding: clamp(24px, 3.6vw, 38px); border-radius: var(--radius); background: var(--raised); border: 1px solid var(--line); }
+.panel-h { display: flex; align-items: center; gap: 12px; margin: 0 0 18px; font: 600 26px/1.15 var(--display); color: var(--navy-900); }
+.panel-h .ico { width: 28px; height: 28px; color: var(--gold-text); }
+.rlist { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; counter-reset: r; }
+.rlist li { counter-increment: r; display: grid; grid-template-columns: 38px 1fr; gap: 12px; padding: 13px 0; border-top: 1px solid var(--line); font-size: 15px; }
+.rlist li:first-child { border-top: 0; padding-top: 0; }
+.rlist li::before { content: counter(r, decimal-leading-zero); font: 600 18px/1.5 var(--display); color: var(--gold-text); }
+.rlist b { font-weight: 600; color: var(--navy-900); }
+.cancel { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.cancel li { position: relative; display: grid; grid-template-columns: 74px 1fr; gap: 16px; padding: 0 0 22px; }
+.cancel li:last-child { padding-bottom: 0; }
+.cancel li::before { content: ""; position: absolute; left: 36px; top: 64px; bottom: 4px; width: 1px; background: var(--line); }
+.cancel li:last-child::before { display: none; }
+.cday { display: grid; place-items: center; width: 74px; height: 64px; border-radius: 14px; background: var(--navy-900); color: var(--on-navy); text-align: center; line-height: 1; }
+.cday b { font: 600 26px/1 var(--display); color: var(--gold-light); }
+.cday small { font-size: 10.5px; letter-spacing: 0.08em; }
+.cancel h4 { margin: 4px 0 0; font: 600 20px/1.2 var(--display); color: var(--navy-900); }
+.cancel p { margin: 4px 0 0; font-size: 14.5px; color: var(--muted); }
+.amt { display: inline-block; margin-top: 6px; padding: 2px 10px; border-radius: 999px; font-size: 12.5px; font-weight: 600; }
+.amt.full { background: #e3efe6; color: var(--ok); }
+.amt.half { background: #f5ead2; color: var(--gold-deep); }
+.amt.none { background: var(--booked-bg); color: var(--booked-fg); }
+
+/* ---------- booking ---------- */
+.book-grid { display: grid; gap: 22px; margin-top: 48px; align-items: start; }
+.cal { padding: clamp(18px, 3vw, 30px); border-radius: 24px; background: var(--raised); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.cal-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.cal-title { font: 600 26px/1 var(--display); color: var(--navy-900); }
+.cal-nav { display: flex; gap: 8px; }
+.cal-nav .iconbtn { border-color: var(--line); color: var(--navy-900); }
+.cal-nav .iconbtn:disabled { opacity: 0.35; cursor: default; }
+.dow, .days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.book-grid > *, .loc-grid > *, .rate-grid > *, .rule-grid > *, .room-grid > *, .about-grid > *, .hero-grid > * { min-width: 0; }
+.dow { margin: 18px 0 6px; font-size: 11.5px; font-weight: 600; letter-spacing: 0.08em; text-align: center; color: var(--muted); }
+.day { position: relative; height: clamp(42px, 5.4vw, 52px); border: 0; border-radius: 12px; background: transparent; font-size: 15px; cursor: pointer; color: var(--ink); }
+.day:hover:not(:disabled) { background: var(--sand); }
+.day:disabled { cursor: not-allowed; color: #b3b6bf; }
+.day.booked { background: var(--booked-bg); color: var(--booked-fg); text-decoration: line-through; }
+.day.in-range { background: #e9eef8; border-radius: 0; }
+.day.start, .day.end { background: var(--navy-900); color: var(--gold-light); font-weight: 600; }
+.day.today::after { content: ""; position: absolute; left: 50%; bottom: 6px; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: var(--gold); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 16px; font-size: 12.5px; color: var(--muted); }
+.legend i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; border-radius: 4px; vertical-align: -1px; }
+.summary { padding: clamp(24px, 3.6vw, 36px); border-radius: 24px; background: var(--navy-900); color: var(--on-navy); }
+.summary h3 { margin: 0; font: 600 28px/1.1 var(--display); }
+.sum-rows { display: grid; gap: 0; margin: 20px 0 0; }
+.sum-row { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(236, 211, 145, 0.16); font-size: 15px; }
+.sum-row span { color: var(--on-navy-muted); }
+.sum-row b { font-weight: 500; text-align: right; }
+.sum-total b { font: 600 28px/1 var(--display); color: var(--gold-light); }
+.sum-hint { margin: 14px 0 0; font-size: 13px; color: var(--on-navy-muted); }
+.summary .btn { width: 100%; margin-top: 22px; }
+.sum-clear { display: block; margin: 12px auto 0; min-height: 44px; padding: 0 12px; border: 0; background: none; color: var(--gold-light); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; font-size: 14px; }
+
+/* ---------- location ---------- */
+.loc-grid { display: grid; gap: 22px; margin-top: 48px; }
+.map { position: relative; min-height: 340px; border-radius: 24px; overflow: hidden; border: 1px solid var(--line); background: var(--sand); }
+.map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: saturate(0.85); }
+.addr { padding: clamp(24px, 3.6vw, 36px); border-radius: 24px; background: var(--navy-900); color: var(--on-navy); }
+.addr address { margin-top: 14px; font: 500 26px/1.25 var(--display); font-style: normal; }
+.addr p { margin: 12px 0 0; color: var(--on-navy-muted); font-size: 14.5px; }
+.addr-btns { display: grid; gap: 10px; margin-top: 24px; }
+.addr-btns .btn { width: 100%; }
+.toast { min-height: 20px; margin: 10px 0 0; font-size: 13px; color: var(--gold-light); }
+.steps { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; counter-reset: s; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 44px 1fr; gap: 14px; padding: 14px 0; border-top: 1px solid var(--line); font-size: 15px; }
+.steps li:first-child { border-top: 0; padding-top: 0; }
+.steps li::before { content: counter(s); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--navy-900); color: var(--gold-light); font: 600 18px/1 var(--display); }
+.steps b { color: var(--navy-900); font-weight: 600; }
+.near-tabs { display: flex; gap: 8px; margin: 0 0 14px; overflow-x: auto; scrollbar-width: none; }
+.near { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.near li { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); }
+.near li:first-child { border-top: 0; }
+.near li[hidden] { display: none; }
+.near .pl { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.near .pl .ico { width: 22px; height: 22px; color: var(--gold-text); }
+.near .pl b { display: block; font-weight: 500; font-size: 15px; color: var(--navy-900); }
+.near .pl small { display: block; font-size: 12.5px; color: var(--muted); }
+.km { font: 600 22px/1 var(--display); color: var(--navy-900); white-space: nowrap; }
+.km small { font: 500 12px/1 var(--sans); color: var(--muted); margin-left: 3px; }
+.bar { grid-column: 1 / -1; height: 3px; border-radius: 3px; background: var(--sand); overflow: hidden; margin-top: -4px; }
+.bar i { display: block; height: 100%; background: var(--gold-metal); }
+.help { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-top: 22px; padding: 22px 24px; border-radius: var(--radius); background: var(--sand); border: 1px solid var(--line); }
+.help p { margin: 0; font: 600 22px/1.2 var(--display); color: var(--navy-900); }
+.help small { display: block; font: 400 14px/1.4 var(--sans); color: var(--muted); margin-top: 4px; }
+
+/* ---------- reviews / social ---------- */
+.social { display: grid; gap: 14px; }
+.soc { display: flex; align-items: center; gap: 18px; padding: 22px 24px; border-radius: var(--radius); background: var(--raised); border: 1px solid var(--line); transition: border-color 0.2s, transform 0.2s; }
+.soc:hover { border-color: var(--gold); transform: translateY(-2px); }
+.soc-ic { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--navy-900); color: var(--gold-light); flex-shrink: 0; }
+.soc-ic .ico { width: 26px; height: 26px; }
+.soc b { display: block; font: 600 22px/1.2 var(--display); color: var(--navy-900); }
+.soc small { font-size: 14px; color: var(--muted); }
+.soc .arrow { margin-left: auto; color: var(--gold-text); }
+
+/* ---------- CTA band ---------- */
+.band { position: relative; overflow: hidden; padding: clamp(70px, 10vw, 120px) 0; text-align: center; color: var(--on-navy); background: radial-gradient(90% 120% at 50% 0%, #1d3a78 0%, var(--navy-900) 50%, var(--navy-950) 100%); }
+.band .h2 { color: var(--on-navy); margin-top: 18px; }
+.band .lead { margin: 18px auto 0; color: var(--on-navy-muted); }
+.band .ctas { justify-content: center; margin-top: 30px; }
+.band-phone { display: block; margin-top: 22px; font: 600 clamp(30px, 5vw, 44px)/1 var(--display); letter-spacing: 0.04em; background: var(--gold-metal); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* ---------- footer ---------- */
+.foot { padding: 72px 0 calc(32px + env(safe-area-inset-bottom)); background: var(--navy-950); color: #d9dceb; }
+.foot-grid { display: grid; gap: 40px; }
+.foot-brand img { width: 96px; height: 96px; border-radius: 18px; border: 1px solid rgba(236, 211, 145, 0.3); }
+.foot-brand p { max-width: 36ch; margin: 18px 0 0; font-size: 14.5px; opacity: 0.75; }
+.foot-h { margin: 0 0 14px; font-size: 12px; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold-light); }
+.foot-list { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; font-size: 14.5px; }
+.foot-list a { display: inline-flex; align-items: center; min-height: 36px; opacity: 0.85; }
+.foot-list a:hover { opacity: 1; color: var(--gold-light); }
+.legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 56px; padding-top: 22px; border-top: 1px solid rgba(236, 211, 145, 0.15); font-size: 13px; opacity: 0.7; }
+.legal a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* floating WhatsApp (phones) */
+.fab { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 55; display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0 20px 0 16px; border-radius: 999px; background: var(--gold-metal); color: var(--navy-950); font-weight: 600; font-size: 15px; box-shadow: 0 16px 34px -12px rgba(6, 15, 39, 0.6); }
+.fab .ico { width: 22px; height: 22px; }
+.mock { position: fixed; left: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 55; padding: 6px 12px; border-radius: 999px; background: rgba(6, 15, 39, 0.82); color: var(--gold-light); font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }
+
+/* ---------- reveal ---------- */
+.rv { opacity: 0; transform: translateY(18px); transition: opacity 0.8s, transform 0.8s; }
+.rv.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+
+/* ---------- breakpoints ---------- */
+@media (min-width: 640px) {
+  .bento { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 200px; }
+  .amen-grid { grid-template-columns: repeat(3, 1fr); }
+  .inroom { grid-template-columns: repeat(2, 1fr); }
+  .addr-btns { grid-template-columns: repeat(2, 1fr); }
+  .addr-btns .btn:first-child { grid-column: 1 / -1; }
+  .social { grid-template-columns: repeat(2, 1fr); }
+  .hero-facts { grid-template-columns: repeat(4, 1fr); }
+  .fact:nth-child(3), .fact:nth-child(4) { border-top: 0; }
+  .fact:nth-child(3) { border-left: 1px solid rgba(236, 211, 145, 0.18); padding-left: 16px; }
+  .kit { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 900px) {
+  .room-grid { grid-template-columns: repeat(3, 1fr); }
+  .room-wide { grid-column: 1 / -1; grid-template-columns: 1fr 1.4fr; }
+  .rate-grid { grid-template-columns: 1fr 1.1fr; }
+  .rule-grid { grid-template-columns: 1.15fr 1fr; }
+  .times { grid-template-columns: repeat(4, 1fr); }
+  .book-grid { grid-template-columns: 1.35fr 1fr; }
+  .loc-grid { grid-template-columns: 1.4fr 1fr; }
+  .loc-grid.two { grid-template-columns: 1fr 1fr; }
+  .amen-grid { grid-template-columns: repeat(5, 1fr); }
+  .foot-grid { grid-template-columns: 1.6fr 1fr 1fr 1.2fr; }
+}
+@media (min-width: 1080px) {
+  .nav { display: flex; }
+  .hdr-cta { display: inline-flex; }
+  .menu-btn { display: none; }
+  .fab, .mock { display: none; }
+  .hero-grid { grid-template-columns: 1.15fr 1fr; padding-bottom: 72px; }
+  .about-grid { grid-template-columns: 1fr 1fr; gap: 80px; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#utama">Langkau ke kandungan</a>
+
+<!-- Line icon sprite (1.5px stroke, gold on navy / bronze on ivory) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6Z"/><path d="M9 8.3c.2-.5.6-.5.9-.5h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.4.7 1.6 2 3 2.5.2.1.4 0 .5-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.7c.2.1.3.2.3.4 0 .5-.2 1.3-.8 1.7-.6.4-1.7.6-3.6-.3-2.1-1-3.5-3-3.9-3.7-.4-.7-.6-1.9.1-3.4Z"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7M3 15h18M3 18v2M21 18v2"/><path d="M6 9V6.5A1.5 1.5 0 0 1 7.5 5h3A1.5 1.5 0 0 1 12 6.5V9M12 9V6.5A1.5 1.5 0 0 1 13.5 5h3A1.5 1.5 0 0 1 18 6.5V9"/></symbol>
+  <symbol id="i-shower" viewBox="0 0 24 24"><path d="M4 21V6a3 3 0 0 1 3-3h1a3 3 0 0 1 3 3v1"/><path d="M8 7h6a3 3 0 0 0-6 0Z"/><path d="M9 12v.5M12 12v.5M15 12v.5M10.5 15v.5M13.5 15v.5M12 18v.5"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 17h14M4 17v-4l2-5a2 2 0 0 1 1.9-1.4h8.2A2 2 0 0 1 18 8l2 5v4"/><path d="M4 13h16M4 17v2M20 17v2"/><circle cx="7.5" cy="15" r=".6"/><circle cx="16.5" cy="15" r=".6"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20v-1a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v1"/><path d="M15.5 4.9a3.2 3.2 0 0 1 0 6.2M18 14.2a5 5 0 0 1 3 4.6v1.2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/><path d="M9.5 4.5 12 6l2.5-1.5M9.5 19.5 12 18l2.5 1.5"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.3a9.5 9.5 0 0 1 13 0M8.6 15.5a5 5 0 0 1 6.8 0"/><circle cx="12" cy="19" r=".8"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 21h8M12 17v4"/></symbol>
+  <symbol id="i-sofa" viewBox="0 0 24 24"><path d="M5 11V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3"/><path d="M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3Z"/><path d="M5 18v2M19 18v2"/></symbol>
+  <symbol id="i-pot" viewBox="0 0 24 24"><path d="M4 10h16v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z"/><path d="M2 10h2M20 10h2M9 6c0-1 1-1 1-2M12 6c0-1 1-1 1-2M15 6c0-1 1-1 1-2"/></symbol>
+  <symbol id="i-pool" viewBox="0 0 24 24"><path d="M2 17c1.7 0 1.7 1.2 3.3 1.2S7 17 8.7 17s1.7 1.2 3.3 1.2 1.7-1.2 3.3-1.2 1.7 1.2 3.4 1.2S20.3 17 22 17"/><path d="M8 14V5.5A1.5 1.5 0 0 1 9.5 4M16 14V5.5A1.5 1.5 0 0 0 14.5 4M8 8h8M8 11.5h8"/></symbol>
+  <symbol id="i-gym" viewBox="0 0 24 24"><path d="M6.5 7v10M17.5 7v10M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/></symbol>
+  <symbol id="i-hall" viewBox="0 0 24 24"><path d="M3 9 12 4l9 5M5 9v10M19 9v10M9.5 9v10M14.5 9v10M3 20h18"/></symbol>
+  <symbol id="i-mosque" viewBox="0 0 24 24"><path d="M6 20v-7a6 6 0 0 1 12 0v7M3 20h18M12 4v3M10 20v-3a2 2 0 0 1 4 0v3"/><path d="M12 4c.8.5 1.2 1 1.2 1.6"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M4 20V8l4-4 4 4v12M4 12h8M14 20c0-5 3-9 7-9"/><path d="M12 15h3"/></symbol>
+  <symbol id="i-court" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5v17M6 6c2.4 2.2 2.4 9.8 0 12M18 6c-2.4 2.2-2.4 9.8 0 12"/></symbol>
+  <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m12 7.5 3.4 2.5-1.3 4h-4.2l-1.3-4Z"/><path d="M12 3.5v4M15.4 10l4.2-1.5M14.1 14l2.6 3.6M9.9 14l-2.6 3.6M8.6 10 4.4 8.5"/></symbol>
+  <symbol id="i-wash" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="13" r="4.5"/><path d="M7 6.5h.01M10 6.5h4"/></symbol>
+  <symbol id="i-shop" viewBox="0 0 24 24"><path d="M4 9.5 5.5 4h13L20 9.5a2.7 2.7 0 0 1-5.3 0 2.7 2.7 0 0 1-5.4 0 2.7 2.7 0 0 1-5.3 0Z"/><path d="M5 12v8h14v-8M10 20v-5h4v5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12.6V4.5A1.5 1.5 0 0 1 4.5 3h8.1l8.4 8.4a1.5 1.5 0 0 1 0 2.1l-7.5 7.5a1.5 1.5 0 0 1-2.1 0Z"/><circle cx="8" cy="8" r="1.4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6Z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-rules" viewBox="0 0 24 24"><path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M9 8h6M9 12h6M9 16h4"/></symbol>
+  <symbol id="i-waves" viewBox="0 0 24 24"><path d="M2 8c1.7 0 1.7 1.2 3.3 1.2S7 8 8.7 8s1.7 1.2 3.3 1.2S13.7 8 15.3 8s1.7 1.2 3.4 1.2S20.3 8 22 8M2 13c1.7 0 1.7 1.2 3.3 1.2S7 13 8.7 13s1.7 1.2 3.3 1.2 1.7-1.2 3.3-1.2 1.7 1.2 3.4 1.2S20.3 13 22 13M2 18c1.7 0 1.7 1.2 3.3 1.2S7 18 8.7 18s1.7 1.2 3.3 1.2 1.7-1.2 3.3-1.2 1.7 1.2 3.4 1.2S20.3 18 22 18"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-uni" viewBox="0 0 24 24"><path d="m2.5 9 9.5-5 9.5 5-9.5 5Z"/><path d="M6.5 11v5c1.5 1.5 3.5 2.2 5.5 2.2s4-.7 5.5-2.2v-5M21.5 9v6"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9Z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4.5h-3a4 4 0 0 0-4 4V11H7.5v3.5H10V21h3.5v-6.5H16l.5-3.5h-3V8.8A.8.8 0 0 1 14 8Z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+  <symbol id="i-nav" viewBox="0 0 24 24"><path d="m3 11 18-8-8 18-2-8Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M10 17h10"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-lift" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 3v18M7.5 9 9 7.5 10.5 9M13.5 7.5 15 9l1.5-1.5"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 8.5-8.5M16 7l2.5 2.5M14 9l2 2"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 64 40"><path d="M6 32 3 10l15 12L32 3l14 19 15-12-3 22Z" stroke-width="2.2"/><path d="M8 37h48" stroke-width="2.2"/><circle cx="3" cy="9" r="2.6" fill="currentColor"/><circle cx="32" cy="3" r="2.6" fill="currentColor"/><circle cx="61" cy="9" r="2.6" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ================= HEADER ================= -->
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-row">
+    <a class="brand" href="#utama" aria-label="HZ D'Kayangan Homestay, ke atas">
+      <img src="assets/logo.jpg" alt="" width="52" height="52">
+      <span class="brand-name"><b>D'Kayangan</b><small>HOMESTAY</small></span>
+    </a>
+    <nav class="nav" aria-label="Utama">
+      <a href="#tentang">Tentang</a>
+      <a href="#kediaman">Kediaman</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#kemudahan">Kemudahan</a>
+      <a href="#kadar">Kadar</a>
+      <a href="#tempah">Tempah</a>
+      <a href="#lokasi">Lokasi</a>
+    </nav>
+    <div class="tools">
+      <a class="btn btn-gold hdr-cta js-wa" href="#"><svg class="ico"><use href="#i-wa"/></svg>WhatsApp</a>
+      <button class="iconbtn menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="drawer"><svg class="ico"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="drawer-bg" data-close></div>
+  <div class="drawer-panel">
+    <div class="drawer-top">
+      <span class="brand-name"><b>D'Kayangan</b><small>HOMESTAY</small></span>
+      <button class="iconbtn" data-close aria-label="Tutup menu"><svg class="ico"><use href="#i-x"/></svg></button>
+    </div>
+    <a class="dl" href="#utama"><span>01</span>Utama</a>
+    <a class="dl" href="#tentang"><span>02</span>Tentang</a>
+    <a class="dl" href="#kediaman"><span>03</span>Kediaman</a>
+    <a class="dl" href="#galeri"><span>04</span>Galeri</a>
+    <a class="dl" href="#kemudahan"><span>05</span>Kemudahan</a>
+    <a class="dl" href="#kadar"><span>06</span>Kadar &amp; Polisi</a>
+    <a class="dl" href="#tempah"><span>07</span>Tempah</a>
+    <a class="dl" href="#lokasi"><span>08</span>Lokasi &amp; Arah</a>
+    <div class="drawer-gap"></div>
+    <a class="btn btn-gold js-wa" href="#"><svg class="ico"><use href="#i-wa"/></svg>Tempah via WhatsApp</a>
+  </div>
+</div>
+
+<main>
+<!-- ================= 01 UTAMA ================= -->
+<section class="hero" id="utama" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div class="rv">
+      <span class="hero-kicker"><svg class="ico"><use href="#i-pin"/></svg>Residensi Adelia 3 · Bangi Avenue</span>
+      <h1 class="h1" id="h1">Rehat mewah,<br>bak di <em>Kayangan</em></h1>
+      <p class="hero-tag">Kediaman 3 bilik tidur berhawa dingin di Bangi Avenue, siap dengan kolam renang, gym dan parkir di bangunan yang sama. Selesa untuk keluarga 6 hingga 8 orang.</p>
+      <div class="ctas">
+        <a class="btn btn-gold" href="#tempah"><svg class="ico"><use href="#i-cal"/></svg>Semak tarikh</a>
+        <a class="btn btn-ghost js-wa" href="#"><svg class="ico"><use href="#i-wa"/></svg>012-387 4004</a>
+      </div>
+      <div class="hero-price"><b>RM250</b><span>semalam<br>setiap hari, satu harga</span><i></i><span>Diskaun istimewa<br>3 malam ke atas</span></div>
+    </div>
+    <div class="arch rv">
+      <svg class="crown" viewBox="0 0 64 40" aria-hidden="true"><use href="#i-crown"/></svg>
+      <div class="arch-pic"><img src="assets/ruang-tamu.jpg" alt="Ruang tamu dan meja makan 6 kerusi, langsir emas dan siling berlampu" width="914" height="670"></div>
+      <div class="arch-badge"><svg class="ico"><use href="#i-pool"/></svg><div><b>Kolam &amp; Gym</b><small>Kemudahan residensi</small></div></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <ul class="hero-facts" style="list-style:none;margin:0;padding:0">
+      <li class="fact"><svg class="ico"><use href="#i-bed"/></svg><div><b>3 Bilik Tidur</b><small>Berhawa dingin</small></div></li>
+      <li class="fact"><svg class="ico"><use href="#i-shower"/></svg><div><b>3 Bilik Air</b><small>Dengan water heater</small></div></li>
+      <li class="fact"><svg class="ico"><use href="#i-car"/></svg><div><b>2 Lot Parkir</b><small>Aras 6, bangunan sama</small></div></li>
+      <li class="fact"><svg class="ico"><use href="#i-users"/></svg><div><b>6–8 Tetamu</b><small>Maksimum 10 orang</small></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= 02 TENTANG ================= -->
+<section class="section" id="tentang" aria-labelledby="h-tentang">
+  <div class="wrap about-grid">
+    <div class="about-pics rv">
+      <div class="about-main"><img src="assets/bilik-tidur.jpg" alt="Bilik tidur utama dengan katil Queen, kepala katil bertilam dan langsir emas" style="object-position:30% 50%" loading="lazy"></div>
+      <div class="about-sub"><img src="assets/bilik-air.jpg" alt="Bilik air dengan water heater, cermin bulat dan sinki" loading="lazy"></div>
+    </div>
+    <div class="rv">
+      <p class="eyebrow"><span class="no">01</span>Tentang</p>
+      <h2 class="h2" id="h-tentang">Kediaman keluarga di tengah <em>Bangi</em></h2>
+      <p class="lead">HZ D'Kayangan Homestay ialah unit residensi lengkap berperabot di Residensi Adelia 3, Bangi Avenue. Tiga bilik tidur berhawa dingin, ruang tamu dengan TV pintar 55 inci, dapur yang lengkap dan akses ke kolam renang, gym serta surau residensi.</p>
+      <p class="lead">Hanya 2 km ke BACC dan Bangi Wonderland, dan dekat dengan universiti sekitar Bangi dan Kajang. Sesuai untuk percutian keluarga, majlis graduasi atau urusan kerja.</p>
+      <p class="about-sig">Selamat datang ke D'Kayangan</p>
+      <div class="stats">
+        <div class="stat"><b>3</b><span>Bilik Tidur</span></div>
+        <div class="stat"><b>3</b><span>Bilik Air</span></div>
+        <div class="stat"><b>10</b><span>Tetamu Maks.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 KEDIAMAN ================= -->
+<section class="section rooms" id="kediaman" aria-labelledby="h-kediaman">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <p class="eyebrow"><span class="no">02</span>Kediaman</p>
+        <h2 class="h2" id="h-kediaman">Setiap ruang, <em>tersedia</em></h2>
+      </div>
+      <p class="lead" style="max-width:44ch">Semua kelengkapan disediakan. Tetamu hanya perlu bawa diri dan keluarga.</p>
+    </div>
+    <div class="room-grid">
+      <article class="room rv">
+        <div class="room-pic"><img src="assets/bilik-tidur.jpg" alt="Bilik tidur dengan katil Queen" style="object-position:25% 50%" loading="lazy"></div>
+        <div class="room-body">
+          <span class="room-no">I · BILIK TIDUR</span>
+          <h3>Tiga bilik berhawa dingin</h3>
+          <p>2 katil Queen dan 2 katil Super Single, selesa untuk 6 hingga 8 orang.</p>
+          <ul class="ticks">
+            <li>3 penghawa dingin dan 3 kipas siling</li>
+            <li>Lampu tidur, meja study dan kerusi</li>
+            <li>6 tuala, 2 rak tuala dan 3 sejadah</li>
+            <li>1 toto dan 4 bantal tambahan</li>
+          </ul>
+        </div>
+      </article>
+      <article class="room rv">
+        <div class="room-pic"><img src="assets/ruang-tamu.jpg" alt="Ruang tamu dengan sofa dan TV" loading="lazy"></div>
+        <div class="room-body">
+          <span class="room-no">II · RUANG TAMU</span>
+          <h3>Ruang tamu &amp; makan</h3>
+          <p>Ruang untuk berkumpul sekeluarga, dengan meja makan 6 orang.</p>
+          <ul class="ticks">
+            <li>Sofa 3 tempat duduk</li>
+            <li>Smart TV 55 inci dengan Netflix percuma</li>
+            <li>WiFi berkelajuan tinggi</li>
+            <li>Pemadam api</li>
+          </ul>
+        </div>
+      </article>
+      <article class="room rv">
+        <div class="room-pic"><img src="assets/bilik-air.jpg" alt="Bilik air dengan water heater" loading="lazy"></div>
+        <div class="room-body">
+          <span class="room-no">III · BILIK AIR</span>
+          <h3>Tiga bilik air</h3>
+          <p>Bersih dan lengkap, dengan air panas di setiap bilik air.</p>
+          <ul class="ticks">
+            <li>3 water heater</li>
+            <li>Sabun mandi percuma</li>
+            <li>Hair dryer disediakan</li>
+          </ul>
+        </div>
+      </article>
+      <article class="room room-wide rv">
+        <div class="room-pic" style="aspect-ratio:auto;min-height:240px;background:var(--navy-900);display:grid;place-items:center;align-content:center;gap:10px;color:var(--gold)">
+          <svg class="ico" style="width:88px;height:88px;stroke-width:1" aria-hidden="true"><use href="#i-pot"/></svg>
+          <span style="font:400 40px/1 var(--script);color:var(--gold-light)">Dapur</span>
+        </div>
+        <div class="room-body">
+          <span class="room-no">IV · DAPUR &amp; DOBI</span>
+          <h3>Dapur lengkap untuk masak sendiri</h3>
+          <p>Dari sarapan hingga makan malam keluarga, semuanya ada.</p>
+          <ul class="ticks kit">
+            <li>Peti sejuk dan microwave</li>
+            <li>Air fryer dan periuk nasi</li>
+            <li>Multicooker 5L (muat seekor ayam)</li>
+            <li>Penapis air Coway</li>
+            <li>Set pinggan mangkuk, mug dan sudu</li>
+            <li>Meja makan 6 orang</li>
+            <li>Mesin basuh 9kg dan sabun baju percuma</li>
+            <li>Seterika dan papan seterika</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 GALERI ================= -->
+<section class="section" id="galeri" aria-labelledby="h-galeri">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <p class="eyebrow"><span class="no">03</span>Galeri</p>
+        <h2 class="h2" id="h-galeri">Lihat <em>sendiri</em></h2>
+      </div>
+    </div>
+    <div class="filters" role="group" aria-label="Tapis galeri">
+      <button class="filter" aria-pressed="true" data-f="all">Semua</button>
+      <button class="filter" aria-pressed="false" data-f="tamu">Ruang Tamu</button>
+      <button class="filter" aria-pressed="false" data-f="tidur">Bilik Tidur</button>
+      <button class="filter" aria-pressed="false" data-f="air">Bilik Air</button>
+    </div>
+    <ul class="bento">
+      <li class="big" data-c="tamu"><button data-src="assets/ruang-tamu.jpg" data-cap="Ruang Tamu &amp; Makan"><img src="assets/ruang-tamu.jpg" alt="Ruang tamu dan ruang makan" loading="lazy"><span class="cap"><span>01</span>Ruang Tamu &amp; Makan</span></button></li>
+      <li data-c="tidur" style="grid-column:span 2"><button data-src="assets/bilik-tidur.jpg" data-cap="Bilik Tidur Utama"><img src="assets/bilik-tidur.jpg" alt="Bilik tidur utama" loading="lazy"><span class="cap"><span>02</span>Bilik Tidur Utama</span></button></li>
+      <li data-c="air" style="grid-column:span 2"><button data-src="assets/bilik-air.jpg" data-cap="Bilik Air"><img src="assets/bilik-air.jpg" alt="Bilik air" loading="lazy"><span class="cap"><span>03</span>Bilik Air</span></button></li>
+    </ul>
+    <p class="gal-note">Mockup: 3 gambar dari poster semasa. Tambah gambar sebenar setiap bilik, kolam dan gym untuk galeri penuh.</p>
+  </div>
+</section>
+
+<!-- ================= 05 KEMUDAHAN ================= -->
+<section class="section amen on-navy" id="kemudahan" aria-labelledby="h-kemudahan">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <p class="eyebrow"><span class="no">04</span>Kemudahan</p>
+        <h2 class="h2" id="h-kemudahan">Kemudahan <em>residensi</em></h2>
+      </div>
+      <p class="lead" style="max-width:44ch">Semua di bangunan yang sama, untuk tetamu D'Kayangan.</p>
+    </div>
+    <div class="amen-grid rv">
+      <div class="amen-item"><svg class="ico"><use href="#i-pool"/></svg><b>Kolam Renang</b><small>Lihat peraturan kolam</small></div>
+      <div class="amen-item"><svg class="ico"><use href="#i-gym"/></svg><b>Gym</b><small>Di bangunan yang sama</small></div>
+      <div class="amen-item"><svg class="ico"><use href="#i-mosque"/></svg><b>Surau</b><small>Dalam kawasan residensi</small></div>
+      <div class="amen-item"><svg class="ico"><use href="#i-hall"/></svg><b>Dewan</b><small>Di kawasan residensi</small></div>
+      <div class="amen-item"><svg class="ico"><use href="#i-play"/></svg><b>Taman Permainan</b><small>Playground kanak-kanak</small></div>
+      <div class="amen-item"><svg class="ico"><use href="#i-court"/></svg><b>Gelanggang</b><small>Di kawasan residensi</small></div>
+      <div class="amen-item"><svg class="ico"><use href="#i-ball"/></svg><b>Futsal</b><small>Gelanggang futsal</small></div>
+      <div class="amen-item"><svg class="ico"><use href="#i-wash"/></svg><b>Dobi Layan Diri</b><small>Dibuka 24 jam</small></div>
+      <div class="amen-item"><svg class="ico"><use href="#i-shop"/></svg><b>Kedai Runcit</b><small>6:00 pagi – 1:00 pagi</small></div>
+      <div class="amen-item"><svg class="ico"><use href="#i-car"/></svg><b>Parkir Aras 6</b><small>2 lot, bangunan sama</small></div>
+    </div>
+    <div class="inroom rv">
+      <div class="inroom-card"><svg class="ico"><use href="#i-snow"/></svg><span>Penghawa dingin di setiap bilik tidur</span></div>
+      <div class="inroom-card"><svg class="ico"><use href="#i-wifi"/></svg><span>WiFi berkelajuan tinggi dan Netflix percuma</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 06 KADAR ================= -->
+<section class="section" id="kadar" aria-labelledby="h-kadar">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <p class="eyebrow"><span class="no">05</span>Kadar &amp; Polisi</p>
+        <h2 class="h2" id="h-kadar">Satu harga, <em>tanpa kejutan</em></h2>
+      </div>
+    </div>
+    <div class="rate-grid">
+      <div class="rate-card rv">
+        <p class="eyebrow">Kadar sewaan</p>
+        <div class="price"><small>RM</small><b>250</b><span>/ malam</span></div>
+        <ul class="rate-days">
+          <li>Hari biasa</li><li>Hujung minggu</li><li>Cuti sekolah</li><li>Cuti umum</li>
+        </ul>
+        <div class="promo"><svg class="ico"><use href="#i-tag"/></svg><div><b>Diskaun istimewa</b><span>Untuk tempahan 3 malam dan ke atas. Tanya harga di WhatsApp.</span></div></div>
+        <a class="btn btn-gold js-wa" href="#"><svg class="ico"><use href="#i-wa"/></svg>Tanya tarikh &amp; harga</a>
+      </div>
+      <div class="terms">
+        <div class="term rv"><svg class="ico"><use href="#i-shield"/></svg><div><h3>Deposit keselamatan RM100</h3><p>Dipulangkan selepas pemeriksaan unit, tertakluk kepada polisi pembatalan di bawah.</p></div></div>
+        <div class="term rv"><svg class="ico"><use href="#i-users"/></svg><div><h3>Maksimum 10 tetamu</h3><p>Tetamu ke-11 dan seterusnya dicaj <b>RM10 seorang</b>.</p></div></div>
+        <div class="term rv"><svg class="ico"><use href="#i-clock"/></svg><div><h3>Check-out lewat</h3><p>Caj <b>RM30</b> untuk 30 minit pertama selepas 12:00 tengah hari.</p></div></div>
+        <div class="term rv"><svg class="ico"><use href="#i-key"/></svg><div><h3>Akses unit</h3><p>Cara masuk dan maklumat unit dihantar melalui WhatsApp sebelum hari check-in.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 07 PERATURAN ================= -->
+<section class="section rules" id="peraturan" aria-labelledby="h-peraturan">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <p class="eyebrow"><span class="no">06</span>Peraturan</p>
+        <h2 class="h2" id="h-peraturan">Terma &amp; <em>syarat</em></h2>
+      </div>
+      <p class="lead" style="max-width:44ch">Supaya setiap tetamu menikmati penginapan yang bersih, selesa dan selamat.</p>
+    </div>
+    <div class="times rv">
+      <div class="time"><small>Check-in</small><b>3:00</b><span>petang</span></div>
+      <div class="time"><small>Check-out</small><b>12:00</b><span>tengah hari</span></div>
+      <div class="time"><small>Tetamu</small><b>10</b><span>orang maksimum</span></div>
+      <div class="time"><small>Deposit</small><b>RM100</b><span>boleh dipulangkan</span></div>
+    </div>
+    <div class="rule-grid">
+      <div class="panel rv">
+        <h3 class="panel-h"><svg class="ico"><use href="#i-rules"/></svg>Peraturan rumah</h3>
+        <ol class="rlist">
+          <li><span><b>Dilarang</b> membawa haiwan peliharaan.</span></li>
+          <li><span><b>Dilarang</b> membawa buah-buahan berbau seperti durian.</span></li>
+          <li><span><b>Dilarang</b> mengalihkan perabot.</span></li>
+          <li><span><b>Dilarang</b> menaiki lif dalam keadaan basah selepas mandi kolam.</span></li>
+          <li><span>Sisa masakan, lauk berkuah dan minyak masak <b>dimasukkan ke dalam plastik</b> dahulu dan dibuang ke dalam tong sampah, bukan ke sinki.</span></li>
+          <li><span><b>Maksimum 10 tetamu.</b> Lebih 10 orang dicaj RM10 seorang.</span></li>
+          <li><span>Caj <b>RM30</b> untuk 30 minit pertama jika lewat check-out.</span></li>
+        </ol>
+      </div>
+      <div style="display:grid;gap:22px">
+        <div class="panel rv">
+          <h3 class="panel-h"><svg class="ico"><use href="#i-cal"/></svg>Polisi pembatalan</h3>
+          <ol class="cancel">
+            <li><div class="cday"><div><b>7</b><br><small>HARI</small></div></div><div><h4>7 hari sebelum check-in</h4><p>Deposit keselamatan dipulangkan sepenuhnya.</p><span class="amt full">RM100 dipulangkan</span></div></li>
+            <li><div class="cday"><div><b>3</b><br><small>HARI</small></div></div><div><h4>3 hari sebelum check-in</h4><p>Separuh deposit keselamatan dipulangkan.</p><span class="amt half">RM50 dipulangkan</span></div></li>
+            <li><div class="cday"><div><b>1</b><br><small>HARI</small></div></div><div><h4>1 hari sebelum check-in</h4><p>Tiada pemulangan, kecuali kes tertentu dengan bukti (kemalangan, kematian atau bencana alam).</p><span class="amt none">RM0</span></div></li>
+          </ol>
+        </div>
+        <div class="panel rv">
+          <h3 class="panel-h"><svg class="ico"><use href="#i-waves"/></svg>Peraturan kolam renang</h3>
+          <ol class="rlist">
+            <li><span>Pakai pakaian renang yang sesuai.</span></li>
+            <li><span>Tidak membawa makanan ke kawasan kolam.</span></li>
+            <li><span>Tukar baju sebelum menaiki lif.</span></li>
+            <li><span>Kanak-kanak mesti diawasi orang dewasa.</span></li>
+            <li><span>Buang sampah ke dalam tong yang disediakan.</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 08 TEMPAH ================= -->
+<section class="section" id="tempah" aria-labelledby="h-tempah">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <p class="eyebrow"><span class="no">07</span>Tempah</p>
+        <h2 class="h2" id="h-tempah">Semak tarikh <em>kosong</em></h2>
+      </div>
+      <p class="lead" style="max-width:44ch">Pilih tarikh check-in dan check-out. Butang WhatsApp akan mengisi tarikh anda secara automatik.</p>
+    </div>
+    <div class="book-grid">
+      <div class="cal rv">
+        <div class="cal-top">
+          <span class="cal-title" id="calTitle" aria-live="polite"></span>
+          <div class="cal-nav">
+            <button class="iconbtn" id="calPrev" aria-label="Bulan sebelumnya"><svg class="ico"><use href="#i-left"/></svg></button>
+            <button class="iconbtn" id="calNext" aria-label="Bulan seterusnya"><svg class="ico"><use href="#i-right"/></svg></button>
+          </div>
+        </div>
+        <div class="dow" aria-hidden="true"><span>Ahd</span><span>Isn</span><span>Sel</span><span>Rab</span><span>Kha</span><span>Jum</span><span>Sab</span></div>
+        <div class="days" id="calDays" role="grid" aria-label="Kalendar tarikh"></div>
+        <div class="legend"><span><i style="background:var(--navy-900)"></i>Pilihan anda</span><span><i style="background:var(--booked-bg)"></i>Sudah ditempah</span><span><i style="background:var(--gold)"></i>Hari ini</span></div>
+      </div>
+      <aside class="summary rv" aria-live="polite">
+        <h3>Ringkasan tempahan</h3>
+        <div class="sum-rows">
+          <div class="sum-row"><span>Check-in</span><b id="sIn">Pilih tarikh</b></div>
+          <div class="sum-row"><span>Check-out</span><b id="sOut">–</b></div>
+          <div class="sum-row"><span>Bilangan malam</span><b id="sN">–</b></div>
+          <div class="sum-row sum-total"><span>Anggaran</span><b id="sT">–</b></div>
+        </div>
+        <p class="sum-hint" id="sHint">Kadar RM250 semalam. Diskaun istimewa untuk 3 malam dan ke atas disahkan di WhatsApp.</p>
+        <a class="btn btn-gold" id="bookWa" href="#" aria-disabled="true"><svg class="ico"><use href="#i-wa"/></svg>Tempah / Runding via WhatsApp</a>
+        <button class="sum-clear" id="sClear" type="button" hidden>Kosongkan pilihan</button>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 09 LOKASI & ARAH ================= -->
+<section class="section rooms" id="lokasi" aria-labelledby="h-lokasi">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <p class="eyebrow"><span class="no">08</span>Lokasi &amp; Arah</p>
+        <h2 class="h2" id="h-lokasi">Di jantung <em>Bangi Avenue</em></h2>
+      </div>
+      <p class="lead" style="max-width:44ch">Dekat dengan universiti, pusat konvensyen dan taman tema sekitar Bangi, Kajang dan Putrajaya.</p>
+    </div>
+    <div class="loc-grid">
+      <div class="map rv">
+        <iframe title="Peta Residensi Adelia 3, Bangi Avenue" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3061.141225509072!2d101.80017769999999!3d2.9104324!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cdcf0011b4acad%3A0x3cc74007fb1e5e3f!2sResidensi%20Adelia%203%20Block%20C!5e1!3m2!1sen!2smy!4v1795316689372!5m2!1sen!2smy"></iframe>
+      </div>
+      <div class="addr rv on-navy">
+        <p class="eyebrow">Alamat</p>
+        <address id="addrText">Residensi Adelia 3, Blok C,<br>Bangi Avenue, Kajang,<br>Selangor.</address>
+        <p>Parkir 2 lot di aras 6, dalam bangunan yang sama.</p>
+        <div class="addr-btns">
+          <button class="btn btn-gold" id="copyAddr" type="button"><svg class="ico"><use href="#i-copy"/></svg>Salin alamat</button>
+          <a class="btn btn-ghost" href="https://maps.app.goo.gl/esMHYT34uHpvxemNA" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg>Google Maps</a>
+          <a class="btn btn-ghost" href="https://waze.com/ul?ll=2.9104324,101.8001777&amp;navigate=yes" target="_blank" rel="noopener"><svg class="ico"><use href="#i-nav"/></svg>Waze</a>
+        </div>
+        <p class="toast" id="toast" role="status"></p>
+      </div>
+    </div>
+
+    <div class="loc-grid two" style="margin-top:22px">
+      <div class="panel rv">
+        <h3 class="panel-h"><svg class="ico"><use href="#i-nav"/></svg>Cara ke sini</h3>
+        <ol class="steps">
+          <li><span>Cari <b>"Residensi Adelia 3 Block C"</b> di Google Maps atau Waze, atau tekan butang di atas.</span></li>
+          <li><span>Masuk ke tempat letak kereta residensi dan naik ke <b>aras 6</b>. Dua lot parkir disediakan untuk tetamu.</span></li>
+          <li><span>Ikut papan tanda ke <b>lif Blok C</b>. Nombor unit dan cara masuk dihantar melalui WhatsApp sebelum check-in.</span></li>
+          <li><span>Check-in bermula <b>3:00 petang</b>. Tiba awal? WhatsApp kami dahulu.</span></li>
+        </ol>
+        <div class="help">
+          <p>Sesat atau perlu bantuan?<small>WhatsApp kami, kami akan bantu tunjuk arah.</small></p>
+          <a class="btn btn-navy js-wa" href="#"><svg class="ico"><use href="#i-wa"/></svg>012-387 4004</a>
+        </div>
+      </div>
+      <div class="panel rv">
+        <h3 class="panel-h"><svg class="ico"><use href="#i-pin"/></svg>Tempat berdekatan</h3>
+        <div class="near-tabs" role="group" aria-label="Tapis tempat berdekatan">
+          <button class="filter" aria-pressed="true" data-n="all">Semua</button>
+          <button class="filter" aria-pressed="false" data-n="edu">Universiti &amp; Kolej</button>
+          <button class="filter" aria-pressed="false" data-n="fun">Tarikan &amp; Beli-belah</button>
+        </div>
+        <ul class="near" id="near"></ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= 10 ULASAN & MEDIA SOSIAL ================= -->
+<section class="section" aria-labelledby="h-sosial" style="padding-bottom:clamp(60px,8vw,100px)">
+  <div class="wrap">
+    <div class="ornament rv" aria-hidden="true"><svg viewBox="0 0 64 40"><use href="#i-crown"/></svg></div>
+    <h2 class="h2 rv" id="h-sosial" style="text-align:center">Ikuti <em>kami</em></h2>
+    <div class="social rv" style="margin-top:36px">
+      <a class="soc" href="https://maps.app.goo.gl/esMHYT34uHpvxemNA" target="_blank" rel="noopener">
+        <span class="soc-ic"><svg class="ico"><use href="#i-star"/></svg></span>
+        <span><b>Ulasan Google</b><small>Baca dan tulis ulasan tetamu</small></span>
+        <svg class="ico arrow"><use href="#i-arrow"/></svg>
+      </a>
+      <a class="soc" href="https://www.facebook.com/share/19ChmMySiL/" target="_blank" rel="noopener">
+        <span class="soc-ic"><svg class="ico"><use href="#i-fb"/></svg></span>
+        <span><b>Facebook HZ D'Kayangan</b><small>Lihat info dan aktiviti terkini</small></span>
+        <svg class="ico arrow"><use href="#i-arrow"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA band -->
+<section class="band" aria-labelledby="h-band">
+  <div class="wrap rv">
+    <div class="ornament" aria-hidden="true"><svg viewBox="0 0 64 40"><use href="#i-crown"/></svg></div>
+    <h2 class="h2" id="h-band">Sedia untuk menginap di <em>Kayangan?</em></h2>
+    <p class="lead">Tempahan dan pertanyaan melalui WhatsApp. Kami balas secepat mungkin.</p>
+    <a class="band-phone js-wa" href="#">012-387 4004</a>
+    <div class="ctas"><a class="btn btn-gold js-wa" href="#"><svg class="ico"><use href="#i-wa"/></svg>WhatsApp sekarang</a><a class="btn btn-ghost" href="#tempah"><svg class="ico"><use href="#i-cal"/></svg>Semak tarikh</a></div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="assets/logo.jpg" alt="Logo HZ D'Kayangan Homestay" width="96" height="96" loading="lazy">
+        <p>Kediaman 3 bilik tidur di Residensi Adelia 3, Bangi Avenue. Rehat mewah untuk keluarga anda.</p>
+      </div>
+      <div>
+        <p class="foot-h">Halaman</p>
+        <ul class="foot-list">
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#kediaman">Kediaman</a></li>
+          <li><a href="#galeri">Galeri</a></li>
+          <li><a href="#kemudahan">Kemudahan</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Maklumat</p>
+        <ul class="foot-list">
+          <li><a href="#kadar">Kadar &amp; Polisi</a></li>
+          <li><a href="#peraturan">Terma &amp; Syarat</a></li>
+          <li><a href="#tempah">Tempah</a></li>
+          <li><a href="#lokasi">Lokasi &amp; Arah</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Hubungi</p>
+        <ul class="foot-list">
+          <li><a class="js-wa" href="#">WhatsApp 012-387 4004</a></li>
+          <li><a href="https://www.facebook.com/share/19ChmMySiL/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://maps.app.goo.gl/esMHYT34uHpvxemNA" target="_blank" rel="noopener">Residensi Adelia 3, Bangi Avenue</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span id="yr"></span> HZ D'Kayangan Homestay</span>
+      <a href="#">Log Masuk Admin</a>
+    </div>
+  </div>
+</footer>
+
+<a class="fab js-wa" href="#" aria-label="WhatsApp 012-387 4004"><svg class="ico"><use href="#i-wa"/></svg>WhatsApp</a>
+<span class="mock" aria-hidden="true">Mockup</span>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Gambar">
+  <button class="iconbtn" id="lbClose" aria-label="Tutup gambar"><svg class="ico"><use href="#i-x"/></svg></button>
+  <img id="lbImg" alt="">
+  <p class="lb-cap" id="lbCap"></p>
+</div>
+
+<script>
+(function () {
+  var PHONE = '60123874004';
+  var RATE = 250;
+  var NAME = "HZ D'Kayangan Homestay";
+  var wa = function (text) { return 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(text); };
+  var general = 'Assalamualaikum, saya ingin bertanya tentang tempahan ' + NAME + ' (Residensi Adelia 3, Bangi Avenue).';
+  document.querySelectorAll('.js-wa').forEach(function (a) { a.href = wa(general); a.target = '_blank'; a.rel = 'noopener'; });
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  /* header */
+  var hdr = document.getElementById('hdr');
+  var onScroll = function () { hdr.classList.toggle('solid', window.scrollY > 40); };
+  onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+
+  /* drawer */
+  var drawer = document.getElementById('drawer'), menuBtn = document.getElementById('menuBtn');
+  var setDrawer = function (open) { drawer.classList.toggle('open', open); menuBtn.setAttribute('aria-expanded', open); document.body.style.overflow = open ? 'hidden' : ''; };
+  menuBtn.addEventListener('click', function () { setDrawer(true); });
+  drawer.addEventListener('click', function (e) { if (e.target.closest('[data-close]') || e.target.closest('a')) setDrawer(false); });
+
+  /* reveal */
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.12 }) : null;
+  document.querySelectorAll('.rv').forEach(function (el) { io ? io.observe(el) : el.classList.add('in'); });
+
+  /* gallery filter + lightbox */
+  var gf = document.querySelectorAll('#galeri .filter');
+  gf.forEach(function (b) { b.addEventListener('click', function () {
+    gf.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    document.querySelectorAll('.bento li').forEach(function (li) { li.hidden = b.dataset.f !== 'all' && li.dataset.c !== b.dataset.f; });
+  }); });
+  var lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+  document.querySelectorAll('.bento button').forEach(function (b) { b.addEventListener('click', function () {
+    lbImg.src = b.dataset.src; lbImg.alt = b.dataset.cap; lbCap.textContent = b.dataset.cap; lb.classList.add('open'); document.getElementById('lbClose').focus();
+  }); });
+  var closeLb = function () { lb.classList.remove('open'); };
+  document.getElementById('lbClose').addEventListener('click', closeLb);
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeLb(); setDrawer(false); } });
+
+  /* nearby places (from the distance poster) */
+  var places = [
+    ['BACC', 'Bangi Avenue Convention Centre', 2, 'fun'], ['Bangi Wonderland', 'Taman tema', 2, 'fun'],
+    ['UIS', 'Universiti Islam Selangor', 4, 'edu'], ['GMI', 'German-Malaysian Institute', 7, 'edu'],
+    ['UKM', 'Universiti Kebangsaan Malaysia', 9, 'edu'], ['UniKL', 'Universiti Kuala Lumpur', 9, 'edu'],
+    ['KKTM', 'Kolej Kemahiran Tinggi MARA', 9, 'edu'], ['Bangi Gateway', 'Pusat beli-belah', 10, 'fun'],
+    ['Nilai 3', 'Pusat borong', 10, 'fun'], ['IPG Bangi', 'Institut Pendidikan Guru', 13, 'edu'],
+    ['Windmill Fun Park', 'Taman rekreasi', 13, 'fun'], ['UNITEN', 'Universiti Tenaga Nasional', 17, 'edu'],
+    ['USIM', 'Universiti Sains Islam Malaysia', 18, 'edu'], ['UPM', 'Universiti Putra Malaysia', 20, 'edu'],
+    ['ILSAS', 'Institut Latihan Sultan Ahmad Shah', 20, 'edu'], ['PICC', 'Pusat Konvensyen Antarabangsa Putrajaya', 20, 'fun']
+  ];
+  var near = document.getElementById('near');
+  near.innerHTML = places.map(function (p) {
+    return '<li data-k="' + p[3] + '"><span class="pl"><svg class="ico"><use href="#i-' + (p[3] === 'edu' ? 'uni' : 'bag') + '"/></svg><span><b>' + p[0] + '</b><small>' + p[1] + '</small></span></span>' +
+      '<span class="km">' + p[2] + '<small>km</small></span><span class="bar"><i style="width:' + Math.max(8, p[2] / 20 * 100) + '%"></i></span></li>';
+  }).join('');
+  var nf = document.querySelectorAll('.near-tabs .filter');
+  nf.forEach(function (b) { b.addEventListener('click', function () {
+    nf.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    near.querySelectorAll('li').forEach(function (li) { li.hidden = b.dataset.n !== 'all' && li.dataset.k !== b.dataset.n; });
+  }); });
+
+  /* copy address */
+  document.getElementById('copyAddr').addEventListener('click', function () {
+    var t = 'Residensi Adelia 3, Blok C, Bangi Avenue, Kajang, Selangor';
+    var done = function () { document.getElementById('toast').textContent = 'Alamat disalin.'; };
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, done); else done();
+  });
+
+  /* availability calendar (demo booked dates) */
+  var MS = ['Januari', 'Februari', 'Mac', 'April', 'Mei', 'Jun', 'Julai', 'Ogos', 'September', 'Oktober', 'November', 'Disember'];
+  var MSS = ['Jan', 'Feb', 'Mac', 'Apr', 'Mei', 'Jun', 'Jul', 'Ogo', 'Sep', 'Okt', 'Nov', 'Dis'];
+  var DAYS = ['Ahad', 'Isnin', 'Selasa', 'Rabu', 'Khamis', 'Jumaat', 'Sabtu'];
+  var today = new Date(); today.setHours(0, 0, 0, 0);
+  var key = function (d) { return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); };
+  var addDays = function (d, n) { var x = new Date(d); x.setDate(x.getDate() + n); return x; };
+  var booked = {};
+  [[3, 2], [9, 3], [17, 2], [24, 4], [38, 2]].forEach(function (r) { for (var i = 0; i < r[1]; i++) booked[key(addDays(today, r[0] + i))] = 1; });
+  var view = new Date(today.getFullYear(), today.getMonth(), 1);
+  var start = null, end = null;
+  var fmt = function (d) { return DAYS[d.getDay()] + ', ' + d.getDate() + ' ' + MSS[d.getMonth()] + ' ' + d.getFullYear(); };
+  var nightsBooked = function (a, b) { for (var d = new Date(a); d < b; d = addDays(d, 1)) if (booked[key(d)]) return true; return false; };
+
+  function render() {
+    document.getElementById('calTitle').textContent = MS[view.getMonth()] + ' ' + view.getFullYear();
+    document.getElementById('calPrev').disabled = view <= new Date(today.getFullYear(), today.getMonth(), 1);
+    var box = document.getElementById('calDays'); box.innerHTML = '';
+    for (var i = 0; i < view.getDay(); i++) box.appendChild(document.createElement('span'));
+    var last = new Date(view.getFullYear(), view.getMonth() + 1, 0).getDate();
+    for (var d = 1; d <= last; d++) {
+      var dt = new Date(view.getFullYear(), view.getMonth(), d);
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'day'; b.textContent = d;
+      b.setAttribute('aria-label', fmt(dt) + (booked[key(dt)] ? ', sudah ditempah' : ''));
+      if (dt < today) b.disabled = true;
+      if (booked[key(dt)]) { b.classList.add('booked'); if (!start || end) b.disabled = true; }
+      if (+dt === +today) b.classList.add('today');
+      if (start && +dt === +start) b.classList.add('start');
+      if (end && +dt === +end) b.classList.add('end');
+      if (start && end && dt > start && dt < end) b.classList.add('in-range');
+      (function (dt) { b.addEventListener('click', function () { pick(dt); }); })(dt);
+      box.appendChild(b);
+    }
+    summary();
+  }
+  function pick(dt) {
+    if (!start || end || dt <= start) { if (booked[key(dt)]) return; start = dt; end = null; }
+    else if (nightsBooked(start, dt)) { start = booked[key(dt)] ? null : dt; end = null; }
+    else end = dt;
+    render();
+  }
+  function summary() {
+    var btn = document.getElementById('bookWa');
+    document.getElementById('sIn').textContent = start ? fmt(start) : 'Pilih tarikh';
+    document.getElementById('sOut').textContent = end ? fmt(end) : (start ? 'Pilih tarikh check-out' : '–');
+    document.getElementById('sClear').hidden = !start;
+    if (start && end) {
+      var n = Math.round((end - start) / 864e5);
+      document.getElementById('sN').textContent = n + ' malam';
+      document.getElementById('sT').textContent = 'RM' + (n * RATE).toLocaleString('ms-MY');
+      document.getElementById('sHint').textContent = n >= 3 ? 'Anda layak untuk diskaun istimewa 3 malam ke atas. Harga akhir disahkan di WhatsApp.' : 'Kadar RM250 semalam. Harga akhir disahkan di WhatsApp.';
+      btn.removeAttribute('aria-disabled'); btn.target = '_blank'; btn.rel = 'noopener';
+      btn.href = wa('Assalamualaikum, saya ingin menempah ' + NAME + '.\nCheck-in: ' + fmt(start) + ' (3:00 petang)\nCheck-out: ' + fmt(end) + ' (12:00 tengah hari)\nBilangan malam: ' + n + '\nBilangan tetamu: ');
+    } else {
+      document.getElementById('sN').textContent = '–'; document.getElementById('sT').textContent = '–';
+      btn.setAttribute('aria-disabled', 'true'); btn.href = '#';
+    }
+  }
+  document.getElementById('calPrev').addEventListener('click', function () { view.setMonth(view.getMonth() - 1); render(); });
+  document.getElementById('calNext').addEventListener('click', function () { view.setMonth(view.getMonth() + 1); render(); });
+  document.getElementById('sClear').addEventListener('click', function () { start = end = null; render(); });
+  render();
+})();
+</script>
+</body>
+</html>

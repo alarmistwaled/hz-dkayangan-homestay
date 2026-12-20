@@ -6,6 +6,8 @@
 <title>HZ D'Kayangan Homestay — Residensi Adelia 3, Bangi Avenue</title>
 <meta name="description" content="Kediaman 3 bilik tidur di Residensi Adelia 3, Bangi Avenue. RM250 semalam, kolam renang, gym, parkir aras 6. Tempah melalui WhatsApp 012-387 4004.">
 <meta name="theme-color" content="#111111">
+<!-- The page is already dark where it needs to be: stop Chrome / Samsung Internet dark modes from recolouring the gold. -->
+<meta name="color-scheme" content="only light">
 <link rel="canonical" href="https://alarmistwaled.github.io/hz-dkayangan-homestay/">
 <link rel="icon" href="assets/logo.jpg">
 <meta property="og:type" content="website">
@@ -34,6 +36,7 @@
    Tempah, Lokasi & Arah, Ulasan, Footer.
    ========================================================================= */
 :root {
+  color-scheme: only light;
   --onyx-950: #080808;
   --onyx-900: #111111;
   --onyx-800: #1b1a18;
@@ -60,6 +63,8 @@
   --radius: 18px;
   --shadow: 0 24px 60px -28px rgba(8, 8, 8, 0.45);
 }
+/* Declaring dark-scheme support makes Samsung Internet skip its forced dark theme; the palette stays the same. */
+@media (prefers-color-scheme: dark) { :root { color-scheme: only light; } }
 * { box-sizing: border-box; }
 html { font-variant-numeric: lining-nums; scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--ivory); color: var(--ink); font: 400 16px/1.7 var(--sans); overflow-x: hidden; }

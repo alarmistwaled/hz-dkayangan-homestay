@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HZ D'Kayangan Homestay — Residensi Adelia 3, Bangi Avenue</title>
 <meta name="description" content="Kediaman 3 bilik tidur di Residensi Adelia 3, Bangi Avenue. RM250 semalam, kolam renang, gym, parkir aras 6. Tempah melalui WhatsApp 012-387 4004.">
-<meta name="theme-color" content="#0b1a3e">
+<meta name="theme-color" content="#111111">
 <link rel="canonical" href="https://alarmistwaled.github.io/hz-dkayangan-homestay/">
 <link rel="icon" href="assets/logo.jpg">
 <meta property="og:type" content="website">
@@ -28,29 +28,29 @@
 <style>
 /* =========================================================================
    HZ D'Kayangan Homestay — public main page mockup (one file, BM only).
-   Identity from the logo: midnight navy, brushed gold, a crowned roof and a
+   Identity from the logo: brushed gold on onyx black (the page runs gold + black; the logo keeps its own navy tile), a crowned roof and a
    flowing script. Structure follows the Laman Haji Pa / Villa HARS public
    pages: Utama, Tentang, Kediaman, Galeri, Kemudahan, Kadar, Peraturan,
    Tempah, Lokasi & Arah, Ulasan, Footer.
    ========================================================================= */
 :root {
-  --navy-950: #060f27;
-  --navy-900: #0b1a3e;
-  --navy-800: #12275a;
-  --navy-700: #1c3770;
+  --onyx-950: #080808;
+  --onyx-900: #111111;
+  --onyx-800: #1b1a18;
+  --onyx-700: #2a2723;
   --gold: #c9a14a;
   --gold-light: #ecd391;
   --gold-deep: #94701f;
-  --gold-text: #8a6a22;          /* gold that passes contrast on ivory */
+  --gold-text: #866720;          /* gold that passes contrast on ivory */
   --gold-metal: linear-gradient(120deg, #8f6a22 0%, #e9cf8b 32%, #c49a43 52%, #f4e3a8 72%, #a67c2e 100%);
-  --ivory: #fbf8f1;
-  --sand: #f3ecdd;
-  --raised: #fffdf8;
-  --line: #e6dbc3;
-  --ink: #141c33;
-  --muted: #5a6074;
-  --on-navy: #f4efe2;
-  --on-navy-muted: #b7bfd3;
+  --ivory: #faf8f3;
+  --sand: #f2ede3;
+  --raised: #ffffff;
+  --line: #e5ddcc;
+  --ink: #151412;
+  --muted: #5e5950;
+  --on-dark: #f4efe4;
+  --on-dark-muted: #b8b1a3;
   --ok: #2f6b4a;
   --booked-bg: #f1e4e0;
   --booked-fg: #93392a;
@@ -58,7 +58,7 @@
   --script: 'Pinyon Script', 'Snell Roundhand', cursive;
   --sans: 'Jost', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --radius: 18px;
-  --shadow: 0 24px 60px -28px rgba(6, 15, 39, 0.45);
+  --shadow: 0 24px 60px -28px rgba(8, 8, 8, 0.45);
 }
 * { box-sizing: border-box; }
 html { font-variant-numeric: lining-nums; scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
@@ -68,7 +68,7 @@ a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.skip { position: absolute; left: 16px; top: -60px; z-index: 90; padding: 10px 16px; border-radius: 10px; background: var(--gold); color: var(--navy-950); font-weight: 600; }
+.skip { position: absolute; left: 16px; top: -60px; z-index: 90; padding: 10px 16px; border-radius: 10px; background: var(--gold); color: var(--onyx-950); font-weight: 600; }
 .skip:focus { top: 12px; }
 .wrap { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px); }
 .section { padding: clamp(76px, 11vw, 140px) 0; }
@@ -78,24 +78,24 @@ button { font: inherit; color: inherit; }
 .eyebrow { display: flex; align-items: center; gap: 12px; margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.26em; text-transform: uppercase; color: var(--gold-text); }
 .eyebrow::before { content: ""; width: 34px; height: 1px; background: currentColor; opacity: 0.7; }
 .eyebrow .no { font-family: var(--display); font-size: 15px; letter-spacing: 0.08em; }
-.on-navy .eyebrow { color: var(--gold-light); }
-.h2 { margin: 16px 0 0; font: 600 clamp(36px, 5.2vw, 60px)/1.04 var(--display); letter-spacing: -0.01em; color: var(--navy-900); }
+.on-dark .eyebrow { color: var(--gold-light); }
+.h2 { margin: 16px 0 0; font: 600 clamp(36px, 5.2vw, 60px)/1.04 var(--display); letter-spacing: -0.01em; color: var(--onyx-900); }
 .h2 em, .h1 em { font-family: var(--script); font-style: normal; font-weight: 400; letter-spacing: 0; background: var(--gold-metal); -webkit-background-clip: text; background-clip: text; color: transparent; padding: 0 0.12em 0 0.04em; }
 .h2 em { font-size: 1.12em; line-height: 0.9; }
-.on-navy .h2 { color: var(--on-navy); }
+.on-dark .h2 { color: var(--on-dark); }
 .lead { margin: 20px 0 0; max-width: 60ch; color: var(--muted); font-size: 17px; }
-.on-navy .lead { color: var(--on-navy-muted); }
+.on-dark .lead { color: var(--on-dark-muted); }
 .head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 20px 40px; }
 
 /* ---------- buttons ---------- */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 26px; border-radius: 999px; border: 1px solid transparent; font-weight: 600; font-size: 15px; letter-spacing: 0.02em; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s, background 0.2s; white-space: nowrap; }
 .btn:hover { transform: translateY(-1px); }
 .btn .ico { width: 20px; height: 20px; }
-.btn-gold { background: var(--gold-metal); background-size: 160% 100%; color: var(--navy-950); box-shadow: 0 10px 26px -12px rgba(201, 161, 74, 0.8); }
+.btn-gold { background: var(--gold-metal); background-size: 160% 100%; color: var(--onyx-950); box-shadow: 0 10px 26px -12px rgba(201, 161, 74, 0.8); }
 .btn-gold:hover { background-position: 100% 0; }
-.btn-navy { background: var(--navy-900); color: var(--on-navy); }
-.btn-ghost { border-color: rgba(236, 211, 145, 0.55); color: var(--on-navy); background: rgba(255, 255, 255, 0.04); }
-.btn-line { border-color: var(--line); color: var(--navy-900); background: var(--raised); }
+.btn-dark { background: var(--onyx-900); color: var(--on-dark); }
+.btn-ghost { border-color: rgba(236, 211, 145, 0.55); color: var(--on-dark); background: rgba(255, 255, 255, 0.04); }
+.btn-line { border-color: var(--line); color: var(--onyx-900); background: var(--raised); }
 .btn[aria-disabled="true"] { opacity: 0.45; pointer-events: none; box-shadow: none; }
 
 /* ---------- ornament ---------- */
@@ -106,8 +106,8 @@ button { font: inherit; color: inherit; }
 svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ---------- header ---------- */
-.hdr { position: fixed; inset: 0 0 auto; z-index: 60; padding-top: env(safe-area-inset-top); color: var(--on-navy); transition: background 0.35s, box-shadow 0.35s; }
-.hdr.solid { background: rgba(11, 26, 62, 0.94); backdrop-filter: blur(12px); box-shadow: 0 1px 0 rgba(236, 211, 145, 0.18); }
+.hdr { position: fixed; inset: 0 0 auto; z-index: 60; padding-top: env(safe-area-inset-top); color: var(--on-dark); transition: background 0.35s, box-shadow 0.35s; }
+.hdr.solid { background: rgba(10, 10, 10, 0.92); backdrop-filter: blur(12px); box-shadow: 0 1px 0 rgba(236, 211, 145, 0.18); }
 .hdr-row { display: flex; align-items: center; gap: 20px; height: 84px; }
 .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .brand img { width: 52px; height: 52px; border-radius: 12px; border: 1px solid rgba(236, 211, 145, 0.35); }
@@ -127,8 +127,8 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
 /* drawer */
 .drawer { position: fixed; inset: 0; z-index: 80; display: none; }
 .drawer.open { display: block; }
-.drawer-bg { position: absolute; inset: 0; background: rgba(6, 15, 39, 0.55); }
-.drawer-panel { position: absolute; top: 0; right: 0; bottom: 0; width: min(360px, 88vw); display: flex; flex-direction: column; padding: calc(22px + env(safe-area-inset-top)) 26px calc(26px + env(safe-area-inset-bottom)); background: var(--navy-900); color: var(--on-navy); overflow-y: auto; }
+.drawer-bg { position: absolute; inset: 0; background: rgba(8, 8, 8, 0.55); }
+.drawer-panel { position: absolute; top: 0; right: 0; bottom: 0; width: min(360px, 88vw); display: flex; flex-direction: column; padding: calc(22px + env(safe-area-inset-top)) 26px calc(26px + env(safe-area-inset-bottom)); background: var(--onyx-900); color: var(--on-dark); overflow-y: auto; }
 .drawer-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
 .drawer a.dl { display: flex; align-items: baseline; gap: 14px; padding: 12px 0; border-bottom: 1px solid rgba(236, 211, 145, 0.16); font: 500 26px/1.2 var(--display); }
 .drawer a.dl span { font: 500 13px/1 var(--sans); color: var(--gold-light); letter-spacing: 0.1em; }
@@ -136,26 +136,26 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
 .drawer-gap { height: 24px; }
 
 /* ---------- hero ---------- */
-.hero { position: relative; overflow: hidden; background: radial-gradient(120% 90% at 85% 10%, #1d3a78 0%, var(--navy-900) 45%, var(--navy-950) 100%); color: var(--on-navy); padding: calc(84px + env(safe-area-inset-top) + 28px) 0 0; }
+.hero { position: relative; overflow: hidden; background: radial-gradient(70% 70% at 78% 22%, rgba(201, 161, 74, 0.16) 0%, transparent 60%), linear-gradient(180deg, var(--onyx-900) 0%, var(--onyx-950) 100%); color: var(--on-dark); padding: calc(84px + env(safe-area-inset-top) + 28px) 0 0; }
 .hero::before { content: ""; position: absolute; inset: 0; opacity: 0.07; background-image: radial-gradient(circle at 1px 1px, var(--gold-light) 1px, transparent 1.4px); background-size: 26px 26px; pointer-events: none; }
 .hero-grid { position: relative; display: grid; gap: 44px; align-items: center; padding-bottom: 56px; }
 .hero-kicker { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(236, 211, 145, 0.35); font-size: 12px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-light); }
 .hero-kicker .ico { width: 16px; height: 16px; }
 .h1 { margin: 22px 0 0; font: 600 clamp(46px, 8.4vw, 92px)/0.98 var(--display); letter-spacing: -0.015em; }
 .h1 em { display: inline-block; font-size: 1.18em; line-height: 0.85; margin-top: 0.08em; }
-.hero-tag { max-width: 46ch; margin: 24px 0 30px; color: var(--on-navy-muted); font-size: clamp(16px, 1.6vw, 18.5px); }
+.hero-tag { max-width: 46ch; margin: 24px 0 30px; color: var(--on-dark-muted); font-size: clamp(16px, 1.6vw, 18.5px); }
 .ctas { display: flex; flex-wrap: wrap; gap: 12px; }
-.hero-price { display: flex; align-items: center; gap: 14px; margin-top: 30px; color: var(--on-navy-muted); font-size: 14px; }
+.hero-price { display: flex; align-items: center; gap: 14px; margin-top: 30px; color: var(--on-dark-muted); font-size: 14px; }
 .hero-price b { font: 600 34px/1 var(--display); color: var(--gold-light); }
 .hero-price i { width: 1px; height: 34px; background: rgba(236, 211, 145, 0.3); }
 .arch { position: relative; justify-self: center; width: min(100%, 440px); }
 .arch-pic { position: relative; aspect-ratio: 4 / 5; border-radius: 220px 220px 18px 18px; overflow: hidden; border: 1px solid rgba(236, 211, 145, 0.5); box-shadow: 0 40px 90px -40px rgba(0, 0, 0, 0.8); }
-.arch-pic img { width: 100%; height: 100%; object-fit: cover; object-position: 40% 50%; }
+.arch-pic img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
 .arch::before { content: ""; position: absolute; inset: -14px; border-radius: 234px 234px 26px 26px; border: 1px solid rgba(236, 211, 145, 0.28); pointer-events: none; }
 .crown { position: absolute; left: 50%; top: -34px; width: 58px; transform: translateX(-50%); color: var(--gold); }
-.arch-badge { position: absolute; left: -10px; bottom: 34px; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 16px; background: rgba(6, 15, 39, 0.82); backdrop-filter: blur(8px); border: 1px solid rgba(236, 211, 145, 0.3); }
+.arch-badge { position: absolute; left: -10px; bottom: 34px; display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 16px; background: rgba(8, 8, 8, 0.82); backdrop-filter: blur(8px); border: 1px solid rgba(236, 211, 145, 0.3); }
 .arch-badge b { display: block; font: 600 22px/1 var(--display); color: var(--gold-light); }
-.arch-badge small { font-size: 12px; color: var(--on-navy-muted); }
+.arch-badge small { font-size: 12px; color: var(--on-dark-muted); }
 .arch-badge .ico { width: 30px; height: 30px; color: var(--gold); }
 .hero-facts { position: relative; display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid rgba(236, 211, 145, 0.18); }
 .fact { display: flex; align-items: center; gap: 14px; padding: 22px 8px; }
@@ -163,72 +163,74 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
 .fact:nth-child(3) { border-left: 0; padding-left: 8px; border-top: 1px solid rgba(236, 211, 145, 0.18); }
 .fact:nth-child(4) { border-top: 1px solid rgba(236, 211, 145, 0.18); }
 .fact .ico { width: 30px; height: 30px; color: var(--gold); }
-.fact b { display: block; font: 600 20px/1.1 var(--display); color: var(--on-navy); }
-.fact small { font-size: 12.5px; color: var(--on-navy-muted); line-height: 1.35; display: block; }
+.fact b { display: block; font: 600 20px/1.1 var(--display); color: var(--on-dark); }
+.fact small { font-size: 12.5px; color: var(--on-dark-muted); line-height: 1.35; display: block; }
 
 /* ---------- about ---------- */
 .about-grid { display: grid; gap: 56px; align-items: center; }
 .about-pics { position: relative; padding: 0 0 60px 0; }
-.about-main { aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.about-main { width: 82%; aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
 .about-main img, .about-sub img { width: 100%; height: 100%; object-fit: cover; }
-.about-sub { position: absolute; right: -6px; bottom: 0; width: 46%; aspect-ratio: 1; border-radius: var(--radius); overflow: hidden; border: 6px solid var(--ivory); box-shadow: var(--shadow); }
+.about-sub { position: absolute; right: 0; bottom: 0; width: 44%; aspect-ratio: 3 / 4; border-radius: var(--radius); overflow: hidden; border: 6px solid var(--ivory); box-shadow: var(--shadow); }
 .about-sig { margin: 26px 0 0; font: 400 34px/1 var(--script); color: var(--gold-text); }
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 34px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .stat { padding: 20px 6px; text-align: center; }
 .stat + .stat { border-left: 1px solid var(--line); }
-.stat b { display: block; font: 600 40px/1 var(--display); color: var(--navy-900); }
+.stat b { display: block; font: 600 40px/1 var(--display); color: var(--onyx-900); }
 .stat span { font-size: 12.5px; color: var(--muted); letter-spacing: 0.04em; }
 
 /* ---------- rooms ---------- */
 .rooms { background: var(--sand); }
 .room-grid { display: grid; gap: 22px; margin-top: 48px; }
 .room { display: flex; flex-direction: column; border-radius: var(--radius); overflow: hidden; background: var(--raised); border: 1px solid var(--line); }
-.room-pic { aspect-ratio: 16 / 10; overflow: hidden; }
+.room-pic { aspect-ratio: 1 / 1; overflow: hidden; background: var(--onyx-900); }
 .room-pic img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
 .room:hover .room-pic img { transform: scale(1.04); }
 .room-body { padding: 24px 24px 26px; }
 .room-no { font: 500 15px/1 var(--display); color: var(--gold-text); letter-spacing: 0.1em; }
-.room h3 { margin: 8px 0 0; font: 600 28px/1.1 var(--display); color: var(--navy-900); }
+.room h3 { margin: 8px 0 0; font: 600 28px/1.1 var(--display); color: var(--onyx-900); }
 .room p { margin: 8px 0 0; color: var(--muted); font-size: 15px; }
 .ticks { display: grid; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; font-size: 14.5px; }
 .ticks li { display: flex; gap: 10px; align-items: flex-start; }
 .ticks li::before { content: ""; flex-shrink: 0; width: 7px; height: 7px; margin-top: 9px; transform: rotate(45deg); background: var(--gold); }
 .room-wide { display: grid; }
+.room-pic-tall { aspect-ratio: 4 / 3; }
 .room-wide .room-body { padding: clamp(26px, 4vw, 44px); }
 .kit { display: grid; grid-template-columns: 1fr; gap: 6px 28px; }
 .sleep { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
-.chip { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--ivory); font-size: 13.5px; color: var(--navy-900); }
+.chip { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--ivory); font-size: 13.5px; color: var(--onyx-900); }
 .chip .ico { width: 18px; height: 18px; color: var(--gold-text); }
 
 /* ---------- gallery ---------- */
 .filters { display: flex; gap: 8px; margin-top: 30px; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; }
 .filters::-webkit-scrollbar { display: none; }
-.filter { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--raised); color: var(--navy-900); font-size: 14px; font-weight: 500; cursor: pointer; white-space: nowrap; }
-.filter[aria-pressed="true"] { background: var(--navy-900); border-color: var(--navy-900); color: var(--on-navy); }
-.bento { display: grid; grid-template-columns: repeat(2, 1fr); grid-auto-rows: 170px; gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
+.filter { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--raised); color: var(--onyx-900); font-size: 14px; font-weight: 500; cursor: pointer; white-space: nowrap; }
+.filter[aria-pressed="true"] { background: var(--onyx-900); border-color: var(--onyx-900); color: var(--on-dark); }
+.bento { display: grid; grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; grid-auto-flow: dense; gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
 .bento li { position: relative; border-radius: 14px; overflow: hidden; }
 .bento li.big { grid-column: span 2; grid-row: span 2; }
+.bento li.tall { grid-row: span 2; }
 .bento li[hidden] { display: none; }
 .bento button { display: block; width: 100%; height: 100%; padding: 0; border: 0; cursor: zoom-in; background: var(--sand); }
 .bento img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
 .bento button:hover img { transform: scale(1.04); }
-.bento .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 14px 10px; background: linear-gradient(transparent, rgba(6, 15, 39, 0.75)); color: #fff; font-size: 13px; font-weight: 500; text-align: left; pointer-events: none; }
+.bento .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 14px 10px; background: linear-gradient(transparent, rgba(8, 8, 8, 0.75)); color: #fff; font-size: 13px; font-weight: 500; text-align: left; pointer-events: none; }
 .bento .cap span { color: var(--gold-light); margin-right: 8px; font-family: var(--display); }
-.lightbox { position: fixed; inset: 0; z-index: 95; display: none; align-items: center; justify-content: center; padding: 70px 16px; background: rgba(6, 15, 39, 0.94); }
+.lightbox { position: fixed; inset: 0; z-index: 95; display: none; align-items: center; justify-content: center; padding: 70px 16px; background: rgba(8, 8, 8, 0.94); }
 .lightbox.open { display: flex; }
 .lightbox img { max-height: 100%; border-radius: 12px; }
-.lightbox .iconbtn { position: absolute; top: calc(16px + env(safe-area-inset-top)); right: 16px; color: var(--on-navy); }
-.lb-cap { position: absolute; left: 0; right: 0; bottom: calc(20px + env(safe-area-inset-bottom)); text-align: center; color: var(--on-navy); font-size: 14px; }
+.lightbox .iconbtn { position: absolute; top: calc(16px + env(safe-area-inset-top)); right: 16px; color: var(--on-dark); }
+.lb-cap { position: absolute; left: 0; right: 0; bottom: calc(20px + env(safe-area-inset-bottom)); text-align: center; color: var(--on-dark); font-size: 14px; }
 
 /* ---------- facilities ---------- */
-.amen { background: var(--navy-900); color: var(--on-navy); position: relative; overflow: hidden; }
+.amen { background: var(--onyx-900); color: var(--on-dark); position: relative; overflow: hidden; }
 .amen::before { content: ""; position: absolute; inset: 0; opacity: 0.06; background-image: radial-gradient(circle at 1px 1px, var(--gold-light) 1px, transparent 1.4px); background-size: 26px 26px; }
 .amen .wrap { position: relative; }
 .amen-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; margin-top: 48px; background: rgba(236, 211, 145, 0.16); border: 1px solid rgba(236, 211, 145, 0.16); border-radius: var(--radius); overflow: hidden; }
-.amen-item { display: flex; flex-direction: column; gap: 14px; padding: 24px 18px; background: var(--navy-900); }
+.amen-item { display: flex; flex-direction: column; gap: 14px; padding: 24px 18px; background: var(--onyx-900); }
 .amen-item .ico { width: 34px; height: 34px; color: var(--gold); }
-.amen-item b { font: 600 21px/1.15 var(--display); color: var(--on-navy); }
-.amen-item small { margin-top: -8px; font-size: 13px; color: var(--on-navy-muted); }
+.amen-item b { font: 600 21px/1.15 var(--display); color: var(--on-dark); }
+.amen-item small { margin-top: -8px; font-size: 13px; color: var(--on-dark-muted); }
 .inroom { display: grid; gap: 14px; margin-top: 18px; }
 .inroom-card { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 14px; border: 1px solid rgba(236, 211, 145, 0.2); background: rgba(255, 255, 255, 0.03); }
 .inroom-card .ico { width: 26px; height: 26px; color: var(--gold-light); }
@@ -236,52 +238,52 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
 
 /* ---------- rates ---------- */
 .rate-grid { display: grid; gap: 22px; margin-top: 48px; }
-.rate-card { position: relative; padding: clamp(28px, 4vw, 44px); border-radius: 24px; background: var(--navy-900); color: var(--on-navy); overflow: hidden; }
+.rate-card { position: relative; padding: clamp(28px, 4vw, 44px); border-radius: 24px; background: var(--onyx-900); color: var(--on-dark); overflow: hidden; }
 .rate-card::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; border: 1px solid rgba(236, 211, 145, 0.25); box-shadow: 0 0 0 30px rgba(236, 211, 145, 0.04); }
 .rate-card .eyebrow { color: var(--gold-light); }
 .price { display: flex; align-items: baseline; gap: 10px; margin-top: 18px; }
 .price small { font: 500 22px/1 var(--display); color: var(--gold-light); }
 .price b { font: 600 clamp(72px, 11vw, 104px)/0.9 var(--display); background: var(--gold-metal); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.price span { color: var(--on-navy-muted); }
+.price span { color: var(--on-dark-muted); }
 .rate-days { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
-.rate-days li { padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(236, 211, 145, 0.28); font-size: 12.5px; color: var(--on-navy); }
+.rate-days li { padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(236, 211, 145, 0.28); font-size: 12.5px; color: var(--on-dark); }
 .promo { display: flex; gap: 14px; align-items: center; margin-top: 24px; padding: 16px 18px; border-radius: 14px; background: rgba(236, 211, 145, 0.1); border: 1px dashed rgba(236, 211, 145, 0.45); }
 .promo .ico { width: 30px; height: 30px; color: var(--gold-light); }
 .promo b { display: block; color: var(--gold-light); font-weight: 600; }
-.promo span { font-size: 14px; color: var(--on-navy-muted); }
+.promo span { font-size: 14px; color: var(--on-dark-muted); }
 .rate-card .btn { margin-top: 26px; width: 100%; }
 .terms { display: grid; gap: 14px; }
 .term { display: flex; gap: 16px; align-items: flex-start; padding: 20px 22px; border-radius: var(--radius); background: var(--raised); border: 1px solid var(--line); }
 .term .ico { width: 30px; height: 30px; color: var(--gold-text); margin-top: 2px; }
-.term h3 { margin: 0; font: 600 21px/1.2 var(--display); color: var(--navy-900); }
+.term h3 { margin: 0; font: 600 21px/1.2 var(--display); color: var(--onyx-900); }
 .term p { margin: 4px 0 0; font-size: 14.5px; color: var(--muted); }
-.term b { color: var(--navy-900); font-weight: 600; }
+.term b { color: var(--onyx-900); font-weight: 600; }
 
 /* ---------- rules ---------- */
 .rules { background: var(--sand); }
 .times { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 44px; }
 .time { padding: 24px 20px; border-radius: var(--radius); background: var(--raised); border: 1px solid var(--line); text-align: center; }
 .time small { display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-text); }
-.time b { display: block; margin-top: 8px; font: 600 clamp(44px, 7vw, 64px)/1 var(--display); color: var(--navy-900); }
+.time b { display: block; margin-top: 8px; font: 600 clamp(44px, 7vw, 64px)/1 var(--display); color: var(--onyx-900); }
 .time span { font-size: 14px; color: var(--muted); }
 .rule-grid { display: grid; gap: 22px; margin-top: 22px; }
 .panel { padding: clamp(24px, 3.6vw, 38px); border-radius: var(--radius); background: var(--raised); border: 1px solid var(--line); }
-.panel-h { display: flex; align-items: center; gap: 12px; margin: 0 0 18px; font: 600 26px/1.15 var(--display); color: var(--navy-900); }
+.panel-h { display: flex; align-items: center; gap: 12px; margin: 0 0 18px; font: 600 26px/1.15 var(--display); color: var(--onyx-900); }
 .panel-h .ico { width: 28px; height: 28px; color: var(--gold-text); }
 .rlist { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; counter-reset: r; }
 .rlist li { counter-increment: r; display: grid; grid-template-columns: 38px 1fr; gap: 12px; padding: 13px 0; border-top: 1px solid var(--line); font-size: 15px; }
 .rlist li:first-child { border-top: 0; padding-top: 0; }
 .rlist li::before { content: counter(r, decimal-leading-zero); font: 600 18px/1.5 var(--display); color: var(--gold-text); }
-.rlist b { font-weight: 600; color: var(--navy-900); }
+.rlist b { font-weight: 600; color: var(--onyx-900); }
 .cancel { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
 .cancel li { position: relative; display: grid; grid-template-columns: 74px 1fr; gap: 16px; padding: 0 0 22px; }
 .cancel li:last-child { padding-bottom: 0; }
 .cancel li::before { content: ""; position: absolute; left: 36px; top: 64px; bottom: 4px; width: 1px; background: var(--line); }
 .cancel li:last-child::before { display: none; }
-.cday { display: grid; place-items: center; width: 74px; height: 64px; border-radius: 14px; background: var(--navy-900); color: var(--on-navy); text-align: center; line-height: 1; }
+.cday { display: grid; place-items: center; width: 74px; height: 64px; border-radius: 14px; background: var(--onyx-900); color: var(--on-dark); text-align: center; line-height: 1; }
 .cday b { font: 600 26px/1 var(--display); color: var(--gold-light); }
 .cday small { font-size: 10.5px; letter-spacing: 0.08em; }
-.cancel h4 { margin: 4px 0 0; font: 600 20px/1.2 var(--display); color: var(--navy-900); }
+.cancel h4 { margin: 4px 0 0; font: 600 20px/1.2 var(--display); color: var(--onyx-900); }
 .cancel p { margin: 4px 0 0; font-size: 14.5px; color: var(--muted); }
 .amt { display: inline-block; margin-top: 6px; padding: 2px 10px; border-radius: 999px; font-size: 12.5px; font-weight: 600; }
 .amt.full { background: #e3efe6; color: var(--ok); }
@@ -292,30 +294,30 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
 .book-grid { display: grid; gap: 22px; margin-top: 48px; align-items: start; }
 .cal { padding: clamp(18px, 3vw, 30px); border-radius: 24px; background: var(--raised); border: 1px solid var(--line); box-shadow: var(--shadow); }
 .cal-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-.cal-title { font: 600 26px/1 var(--display); color: var(--navy-900); }
+.cal-title { font: 600 26px/1 var(--display); color: var(--onyx-900); }
 .cal-nav { display: flex; gap: 8px; }
-.cal-nav .iconbtn { border-color: var(--line); color: var(--navy-900); }
+.cal-nav .iconbtn { border-color: var(--line); color: var(--onyx-900); }
 .cal-nav .iconbtn:disabled { opacity: 0.35; cursor: default; }
 .dow, .days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
 .book-grid > *, .loc-grid > *, .rate-grid > *, .rule-grid > *, .room-grid > *, .about-grid > *, .hero-grid > * { min-width: 0; }
 .dow { margin: 18px 0 6px; font-size: 11.5px; font-weight: 600; letter-spacing: 0.08em; text-align: center; color: var(--muted); }
 .day { position: relative; height: clamp(42px, 5.4vw, 52px); border: 0; border-radius: 12px; background: transparent; font-size: 15px; cursor: pointer; color: var(--ink); }
 .day:hover:not(:disabled) { background: var(--sand); }
-.day:disabled { cursor: not-allowed; color: #b3b6bf; }
+.day:disabled { cursor: not-allowed; color: #b9b3a7; }
 .day.booked { background: var(--booked-bg); color: var(--booked-fg); text-decoration: line-through; }
-.day.in-range { background: #e9eef8; border-radius: 0; }
-.day.start, .day.end { background: var(--navy-900); color: var(--gold-light); font-weight: 600; }
+.day.in-range { background: #f4ead3; border-radius: 0; }
+.day.start, .day.end { background: var(--onyx-900); color: var(--gold-light); font-weight: 600; }
 .day.today::after { content: ""; position: absolute; left: 50%; bottom: 6px; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: var(--gold); }
 .legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 16px; font-size: 12.5px; color: var(--muted); }
 .legend i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; border-radius: 4px; vertical-align: -1px; }
-.summary { padding: clamp(24px, 3.6vw, 36px); border-radius: 24px; background: var(--navy-900); color: var(--on-navy); }
+.summary { padding: clamp(24px, 3.6vw, 36px); border-radius: 24px; background: var(--onyx-900); color: var(--on-dark); }
 .summary h3 { margin: 0; font: 600 28px/1.1 var(--display); }
 .sum-rows { display: grid; gap: 0; margin: 20px 0 0; }
 .sum-row { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(236, 211, 145, 0.16); font-size: 15px; }
-.sum-row span { color: var(--on-navy-muted); }
+.sum-row span { color: var(--on-dark-muted); }
 .sum-row b { font-weight: 500; text-align: right; }
 .sum-total b { font: 600 28px/1 var(--display); color: var(--gold-light); }
-.sum-hint { margin: 14px 0 0; font-size: 13px; color: var(--on-navy-muted); }
+.sum-hint { margin: 14px 0 0; font-size: 13px; color: var(--on-dark-muted); }
 .summary .btn { width: 100%; margin-top: 22px; }
 .sum-clear { display: block; margin: 12px auto 0; min-height: 44px; padding: 0 12px; border: 0; background: none; color: var(--gold-light); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; font-size: 14px; }
 
@@ -323,17 +325,17 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
 .loc-grid { display: grid; gap: 22px; margin-top: 48px; }
 .map { position: relative; min-height: 340px; border-radius: 24px; overflow: hidden; border: 1px solid var(--line); background: var(--sand); }
 .map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: saturate(0.85); }
-.addr { padding: clamp(24px, 3.6vw, 36px); border-radius: 24px; background: var(--navy-900); color: var(--on-navy); }
+.addr { padding: clamp(24px, 3.6vw, 36px); border-radius: 24px; background: var(--onyx-900); color: var(--on-dark); }
 .addr address { margin-top: 14px; font: 500 26px/1.25 var(--display); font-style: normal; }
-.addr p { margin: 12px 0 0; color: var(--on-navy-muted); font-size: 14.5px; }
+.addr p { margin: 12px 0 0; color: var(--on-dark-muted); font-size: 14.5px; }
 .addr-btns { display: grid; gap: 10px; margin-top: 24px; }
 .addr-btns .btn { width: 100%; }
 .toast { min-height: 20px; margin: 10px 0 0; font-size: 13px; color: var(--gold-light); }
 .steps { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; counter-reset: s; }
 .steps li { counter-increment: s; display: grid; grid-template-columns: 44px 1fr; gap: 14px; padding: 14px 0; border-top: 1px solid var(--line); font-size: 15px; }
 .steps li:first-child { border-top: 0; padding-top: 0; }
-.steps li::before { content: counter(s); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--navy-900); color: var(--gold-light); font: 600 18px/1 var(--display); }
-.steps b { color: var(--navy-900); font-weight: 600; }
+.steps li::before { content: counter(s); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--onyx-900); color: var(--gold-light); font: 600 18px/1 var(--display); }
+.steps b { color: var(--onyx-900); font-weight: 600; }
 .near-tabs { display: flex; gap: 8px; margin: 0 0 14px; overflow-x: auto; scrollbar-width: none; }
 .near { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
 .near li { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); }
@@ -341,35 +343,35 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
 .near li[hidden] { display: none; }
 .near .pl { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .near .pl .ico { width: 22px; height: 22px; color: var(--gold-text); }
-.near .pl b { display: block; font-weight: 500; font-size: 15px; color: var(--navy-900); }
+.near .pl b { display: block; font-weight: 500; font-size: 15px; color: var(--onyx-900); }
 .near .pl small { display: block; font-size: 12.5px; color: var(--muted); }
-.km { font: 600 22px/1 var(--display); color: var(--navy-900); white-space: nowrap; }
+.km { font: 600 22px/1 var(--display); color: var(--onyx-900); white-space: nowrap; }
 .km small { font: 500 12px/1 var(--sans); color: var(--muted); margin-left: 3px; }
 .bar { grid-column: 1 / -1; height: 3px; border-radius: 3px; background: var(--sand); overflow: hidden; margin-top: -4px; }
 .bar i { display: block; height: 100%; background: var(--gold-metal); }
 .help { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-top: 22px; padding: 22px 24px; border-radius: var(--radius); background: var(--sand); border: 1px solid var(--line); }
-.help p { margin: 0; font: 600 22px/1.2 var(--display); color: var(--navy-900); }
+.help p { margin: 0; font: 600 22px/1.2 var(--display); color: var(--onyx-900); }
 .help small { display: block; font: 400 14px/1.4 var(--sans); color: var(--muted); margin-top: 4px; }
 
 /* ---------- reviews / social ---------- */
 .social { display: grid; gap: 14px; }
 .soc { display: flex; align-items: center; gap: 18px; padding: 22px 24px; border-radius: var(--radius); background: var(--raised); border: 1px solid var(--line); transition: border-color 0.2s, transform 0.2s; }
 .soc:hover { border-color: var(--gold); transform: translateY(-2px); }
-.soc-ic { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--navy-900); color: var(--gold-light); flex-shrink: 0; }
+.soc-ic { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--onyx-900); color: var(--gold-light); flex-shrink: 0; }
 .soc-ic .ico { width: 26px; height: 26px; }
-.soc b { display: block; font: 600 22px/1.2 var(--display); color: var(--navy-900); }
+.soc b { display: block; font: 600 22px/1.2 var(--display); color: var(--onyx-900); }
 .soc small { font-size: 14px; color: var(--muted); }
 .soc .arrow { margin-left: auto; color: var(--gold-text); }
 
 /* ---------- CTA band ---------- */
-.band { position: relative; overflow: hidden; padding: clamp(70px, 10vw, 120px) 0; text-align: center; color: var(--on-navy); background: radial-gradient(90% 120% at 50% 0%, #1d3a78 0%, var(--navy-900) 50%, var(--navy-950) 100%); }
-.band .h2 { color: var(--on-navy); margin-top: 18px; }
-.band .lead { margin: 18px auto 0; color: var(--on-navy-muted); }
+.band { position: relative; overflow: hidden; padding: clamp(70px, 10vw, 120px) 0; text-align: center; color: var(--on-dark); background: radial-gradient(60% 90% at 50% 0%, rgba(201, 161, 74, 0.18) 0%, transparent 70%), var(--onyx-950); border-top: 1px solid rgba(201, 161, 74, 0.25); }
+.band .h2 { color: var(--on-dark); margin-top: 18px; }
+.band .lead { margin: 18px auto 0; color: var(--on-dark-muted); }
 .band .ctas { justify-content: center; margin-top: 30px; }
 .band-phone { display: block; margin-top: 22px; font: 600 clamp(30px, 5vw, 44px)/1 var(--display); letter-spacing: 0.04em; background: var(--gold-metal); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
 /* ---------- footer ---------- */
-.foot { padding: 72px 0 calc(32px + env(safe-area-inset-bottom)); background: var(--navy-950); color: #d9dceb; }
+.foot { padding: 72px 0 calc(32px + env(safe-area-inset-bottom)); background: var(--onyx-950); color: #d8d2c4; }
 .foot-grid { display: grid; gap: 40px; }
 .foot-brand img { width: 96px; height: 96px; border-radius: 18px; border: 1px solid rgba(236, 211, 145, 0.3); }
 .foot-brand p { max-width: 36ch; margin: 18px 0 0; font-size: 14.5px; opacity: 0.75; }
@@ -381,7 +383,7 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
 .legal a { text-decoration: underline; text-underline-offset: 3px; }
 
 /* floating WhatsApp (phones) */
-.fab { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 55; display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0 20px 0 16px; border-radius: 999px; background: var(--gold-metal); color: var(--navy-950); font-weight: 600; font-size: 15px; box-shadow: 0 16px 34px -12px rgba(6, 15, 39, 0.6); }
+.fab { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 55; display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0 20px 0 16px; border-radius: 999px; background: var(--gold-metal); color: var(--onyx-950); font-weight: 600; font-size: 15px; box-shadow: 0 16px 34px -12px rgba(8, 8, 8, 0.6); }
 .fab .ico { width: 22px; height: 22px; }
 
 /* ---------- reveal ---------- */
@@ -391,7 +393,7 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
 
 /* ---------- breakpoints ---------- */
 @media (min-width: 640px) {
-  .bento { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 200px; }
+  .bento { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 230px; }
   .amen-grid { grid-template-columns: repeat(3, 1fr); }
   .inroom { grid-template-columns: repeat(2, 1fr); }
   .addr-btns { grid-template-columns: repeat(2, 1fr); }
@@ -405,6 +407,7 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
 @media (min-width: 900px) {
   .room-grid { grid-template-columns: repeat(3, 1fr); }
   .room-wide { grid-column: 1 / -1; grid-template-columns: 1fr 1.4fr; }
+  .room-pic-tall { aspect-ratio: auto; min-height: 100%; }
   .rate-grid { grid-template-columns: 1fr 1.1fr; }
   .rule-grid { grid-template-columns: 1.15fr 1fr; }
   .times { grid-template-columns: repeat(4, 1fr); }
@@ -427,7 +430,7 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
 <body>
 <a class="skip" href="#utama">Langkau ke kandungan</a>
 
-<!-- Line icon sprite (1.5px stroke, gold on navy / bronze on ivory) -->
+<!-- Line icon sprite (1.5px stroke, gold on onyx / bronze on ivory) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-wa" viewBox="0 0 24 24"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6Z"/><path d="M9 8.3c.2-.5.6-.5.9-.5h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.4.7 1.6 2 3 2.5.2.1.4 0 .5-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.7c.2.1.3.2.3.4 0 .5-.2 1.3-.8 1.7-.6.4-1.7.6-3.6-.3-2.1-1-3.5-3-3.9-3.7-.4-.7-.6-1.9.1-3.4Z"/></symbol>
   <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7M3 15h18M3 18v2M21 18v2"/><path d="M6 9V6.5A1.5 1.5 0 0 1 7.5 5h3A1.5 1.5 0 0 1 12 6.5V9M12 9V6.5A1.5 1.5 0 0 1 13.5 5h3A1.5 1.5 0 0 1 18 6.5V9"/></symbol>
@@ -530,7 +533,7 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
     </div>
     <div class="arch rv">
       <svg class="crown" viewBox="0 0 64 40" aria-hidden="true"><use href="#i-crown"/></svg>
-      <div class="arch-pic"><img src="assets/ruang-tamu.jpg" alt="Ruang tamu dan meja makan 6 kerusi, langsir emas dan siling berlampu" width="914" height="670"></div>
+      <div class="arch-pic"><img src="assets/foto/ruang-utama-s.jpg" srcset="assets/foto/ruang-utama-s.jpg 600w, assets/foto/ruang-utama.jpg 1200w" sizes="(min-width: 1080px) 440px, 90vw" alt="Ruang tamu dan meja makan 6 kerusi, siling berlampu dan dinding marmar" width="600" height="800" fetchpriority="high"></div>
       <div class="arch-badge"><svg class="ico"><use href="#i-pool"/></svg><div><b>Kolam &amp; Gym</b><small>Kemudahan residensi</small></div></div>
     </div>
   </div>
@@ -548,8 +551,8 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
 <section class="section" id="tentang" aria-labelledby="h-tentang">
   <div class="wrap about-grid">
     <div class="about-pics rv">
-      <div class="about-main"><img src="assets/bilik-tidur.jpg" alt="Bilik tidur utama dengan katil Queen, kepala katil bertilam dan langsir emas" style="object-position:30% 50%" loading="lazy"></div>
-      <div class="about-sub"><img src="assets/bilik-air.jpg" alt="Bilik air dengan water heater, cermin bulat dan sinki" loading="lazy"></div>
+      <div class="about-main"><img src="assets/foto/ruang-tamu-s.jpg" srcset="assets/foto/ruang-tamu-s.jpg 600w, assets/foto/ruang-tamu.jpg 1200w" sizes="(min-width: 1080px) 40vw, 82vw" alt="Ruang tamu dengan sofa, TV pintar dan siling berlampu" width="600" height="800" loading="lazy"></div>
+      <div class="about-sub"><img src="assets/foto/dinding-marmar-s.jpg" srcset="assets/foto/dinding-marmar-s.jpg 600w, assets/foto/dinding-marmar.jpg 1200w" sizes="(min-width: 1080px) 20vw, 44vw" alt="Dinding marmar berurat emas dengan cermin bulat" width="600" height="800" loading="lazy"></div>
     </div>
     <div class="rv">
       <p class="eyebrow"><span class="no">01</span>Tentang</p>
@@ -578,12 +581,13 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
     </div>
     <div class="room-grid">
       <article class="room rv">
-        <div class="room-pic"><img src="assets/bilik-tidur.jpg" alt="Bilik tidur dengan katil Queen" style="object-position:25% 50%" loading="lazy"></div>
+        <div class="room-pic"><img src="assets/foto/bilik-utama-katil-s.jpg" srcset="assets/foto/bilik-utama-katil-s.jpg 600w, assets/foto/bilik-utama-katil.jpg 1200w" sizes="(min-width: 900px) 33vw, 100vw" alt="Bilik tidur utama dengan katil Queen dan bilik air sendiri" width="600" height="800" style="object-position:50% 70%" loading="lazy"></div>
         <div class="room-body">
           <span class="room-no">I · BILIK TIDUR</span>
           <h3>Tiga bilik berhawa dingin</h3>
           <p>2 katil Queen dan 2 katil Super Single, selesa untuk 6 hingga 8 orang.</p>
           <ul class="ticks">
+            <li>Bilik utama dengan bilik air sendiri</li>
             <li>3 penghawa dingin dan 3 kipas siling</li>
             <li>Lampu tidur, meja study dan kerusi</li>
             <li>6 tuala, 2 rak tuala dan 3 sejadah</li>
@@ -592,7 +596,7 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
         </div>
       </article>
       <article class="room rv">
-        <div class="room-pic"><img src="assets/ruang-tamu.jpg" alt="Ruang tamu dengan sofa dan TV" loading="lazy"></div>
+        <div class="room-pic"><img src="assets/foto/ruang-tamu-tv-s.jpg" srcset="assets/foto/ruang-tamu-tv-s.jpg 600w, assets/foto/ruang-tamu-tv.jpg 1200w" sizes="(min-width: 900px) 33vw, 100vw" alt="Ruang tamu dengan sofa dan Smart TV" width="600" height="800" style="object-position:50% 70%" loading="lazy"></div>
         <div class="room-body">
           <span class="room-no">II · RUANG TAMU</span>
           <h3>Ruang tamu &amp; makan</h3>
@@ -606,7 +610,7 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
         </div>
       </article>
       <article class="room rv">
-        <div class="room-pic"><img src="assets/bilik-air.jpg" alt="Bilik air dengan water heater" loading="lazy"></div>
+        <div class="room-pic"><img src="assets/foto/bilik-air-s.jpg" srcset="assets/foto/bilik-air-s.jpg 600w, assets/foto/bilik-air.jpg 1200w" sizes="(min-width: 900px) 33vw, 100vw" alt="Bilik air dengan water heater dan cermin bulat" width="600" height="800" style="object-position:50% 40%" loading="lazy"></div>
         <div class="room-body">
           <span class="room-no">III · BILIK AIR</span>
           <h3>Tiga bilik air</h3>
@@ -619,10 +623,7 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
         </div>
       </article>
       <article class="room room-wide rv">
-        <div class="room-pic" style="aspect-ratio:auto;min-height:240px;background:var(--navy-900);display:grid;place-items:center;align-content:center;gap:10px;color:var(--gold)">
-          <svg class="ico" style="width:88px;height:88px;stroke-width:1" aria-hidden="true"><use href="#i-pot"/></svg>
-          <span style="font:400 40px/1 var(--script);color:var(--gold-light)">Dapur</span>
-        </div>
+        <div class="room-pic room-pic-tall"><img src="assets/foto/dapur-makan-s.jpg" srcset="assets/foto/dapur-makan-s.jpg 600w, assets/foto/dapur-makan.jpg 1200w" sizes="(min-width: 900px) 40vw, 100vw" alt="Dapur lengkap dengan kabinet kayu, peti sejuk dan ruang makan" width="600" height="800" style="object-position:50% 62%" loading="lazy"></div>
         <div class="room-body">
           <span class="room-no">IV · DAPUR &amp; DOBI</span>
           <h3>Dapur lengkap untuk masak sendiri</h3>
@@ -656,18 +657,31 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
       <button class="filter" aria-pressed="true" data-f="all">Semua</button>
       <button class="filter" aria-pressed="false" data-f="tamu">Ruang Tamu</button>
       <button class="filter" aria-pressed="false" data-f="tidur">Bilik Tidur</button>
+      <button class="filter" aria-pressed="false" data-f="dapur">Dapur</button>
       <button class="filter" aria-pressed="false" data-f="air">Bilik Air</button>
     </div>
     <ul class="bento">
-      <li class="big" data-c="tamu"><button data-src="assets/ruang-tamu.jpg" data-cap="Ruang Tamu &amp; Makan"><img src="assets/ruang-tamu.jpg" alt="Ruang tamu dan ruang makan" loading="lazy"><span class="cap"><span>01</span>Ruang Tamu &amp; Makan</span></button></li>
-      <li data-c="tidur" style="grid-column:span 2"><button data-src="assets/bilik-tidur.jpg" data-cap="Bilik Tidur Utama"><img src="assets/bilik-tidur.jpg" alt="Bilik tidur utama" loading="lazy"><span class="cap"><span>02</span>Bilik Tidur Utama</span></button></li>
-      <li data-c="air" style="grid-column:span 2"><button data-src="assets/bilik-air.jpg" data-cap="Bilik Air"><img src="assets/bilik-air.jpg" alt="Bilik air" loading="lazy"><span class="cap"><span>03</span>Bilik Air</span></button></li>
+      <li class="big" data-c="tamu"><button data-src="assets/foto/ruang-utama.jpg" data-cap="Ruang Tamu &amp; Makan"><img src="assets/foto/ruang-utama-s.jpg" srcset="assets/foto/ruang-utama-s.jpg 600w, assets/foto/ruang-utama.jpg 1200w" sizes="(min-width: 640px) 50vw, 100vw" alt="Ruang Tamu dan Makan" width="600" height="800" loading="lazy"><span class="cap"><span>01</span>Ruang Tamu &amp; Makan</span></button></li>
+      <li class="tall" data-c="tamu"><button data-src="assets/foto/ruang-tamu.jpg" data-cap="Ruang Tamu"><img src="assets/foto/ruang-tamu-s.jpg" srcset="assets/foto/ruang-tamu-s.jpg 600w, assets/foto/ruang-tamu.jpg 1200w" sizes="(min-width: 640px) 25vw, 50vw" alt="Ruang Tamu" width="600" height="800" loading="lazy"><span class="cap"><span>02</span>Ruang Tamu</span></button></li>
+      <li class="tall" data-c="tidur"><button data-src="assets/foto/bilik-utama-katil.jpg" data-cap="Bilik Utama"><img src="assets/foto/bilik-utama-katil-s.jpg" srcset="assets/foto/bilik-utama-katil-s.jpg 600w, assets/foto/bilik-utama-katil.jpg 1200w" sizes="(min-width: 640px) 25vw, 50vw" alt="Bilik Utama" width="600" height="800" loading="lazy"><span class="cap"><span>03</span>Bilik Utama</span></button></li>
+      <li class="tall" data-c="tamu"><button data-src="assets/foto/dinding-marmar.jpg" data-cap="Dinding Marmar"><img src="assets/foto/dinding-marmar-s.jpg" srcset="assets/foto/dinding-marmar-s.jpg 600w, assets/foto/dinding-marmar.jpg 1200w" sizes="(min-width: 640px) 25vw, 50vw" alt="Dinding Marmar" width="600" height="800" loading="lazy"><span class="cap"><span>04</span>Dinding Marmar</span></button></li>
+      <li data-c="tidur"><button data-src="assets/foto/bilik-utama.jpg" data-cap="Bilik Utama"><img src="assets/foto/bilik-utama-s.jpg" srcset="assets/foto/bilik-utama-s.jpg 600w, assets/foto/bilik-utama.jpg 1200w" sizes="(min-width: 640px) 25vw, 50vw" alt="Bilik Utama" width="600" height="800" loading="lazy"><span class="cap"><span>05</span>Bilik Utama</span></button></li>
+      <li data-c="tidur"><button data-src="assets/foto/bilik-utama-air.jpg" data-cap="Bilik Utama · Bilik Air Sendiri"><img src="assets/foto/bilik-utama-air-s.jpg" srcset="assets/foto/bilik-utama-air-s.jpg 600w, assets/foto/bilik-utama-air.jpg 1200w" sizes="(min-width: 640px) 25vw, 50vw" alt="Bilik Utama · Bilik Air Sendiri" width="600" height="800" loading="lazy"><span class="cap"><span>06</span>Bilik Utama · Bilik Air Sendiri</span></button></li>
+      <li class="tall" data-c="dapur"><button data-src="assets/foto/dapur-makan.jpg" data-cap="Dapur &amp; Ruang Makan"><img src="assets/foto/dapur-makan-s.jpg" srcset="assets/foto/dapur-makan-s.jpg 600w, assets/foto/dapur-makan.jpg 1200w" sizes="(min-width: 640px) 25vw, 50vw" alt="Dapur dan Ruang Makan" width="600" height="800" loading="lazy"><span class="cap"><span>07</span>Dapur &amp; Ruang Makan</span></button></li>
+      <li data-c="tidur"><button data-src="assets/foto/bilik-2.jpg" data-cap="Bilik 02 · Katil Queen"><img src="assets/foto/bilik-2-s.jpg" srcset="assets/foto/bilik-2-s.jpg 600w, assets/foto/bilik-2.jpg 1200w" sizes="(min-width: 640px) 25vw, 50vw" alt="Bilik 02 · Katil Queen" width="600" height="800" loading="lazy"><span class="cap"><span>08</span>Bilik 02 · Katil Queen</span></button></li>
+      <li class="tall" data-c="tidur"><button data-src="assets/foto/bilik-3.jpg" data-cap="Bilik 03 · 2 Super Single"><img src="assets/foto/bilik-3-s.jpg" srcset="assets/foto/bilik-3-s.jpg 600w, assets/foto/bilik-3.jpg 1200w" sizes="(min-width: 640px) 25vw, 50vw" alt="Bilik 03 · 2 Super Single" width="600" height="800" loading="lazy"><span class="cap"><span>09</span>Bilik 03 · 2 Super Single</span></button></li>
+      <li data-c="tamu"><button data-src="assets/foto/ruang-tamu-tv.jpg" data-cap="Ruang Tamu · Smart TV"><img src="assets/foto/ruang-tamu-tv-s.jpg" srcset="assets/foto/ruang-tamu-tv-s.jpg 600w, assets/foto/ruang-tamu-tv.jpg 1200w" sizes="(min-width: 640px) 25vw, 50vw" alt="Ruang Tamu · Smart TV" width="600" height="800" loading="lazy"><span class="cap"><span>10</span>Ruang Tamu · Smart TV</span></button></li>
+      <li data-c="dapur"><button data-src="assets/foto/dapur-peralatan.jpg" data-cap="Air Fryer, Periuk &amp; Microwave"><img src="assets/foto/dapur-peralatan-s.jpg" srcset="assets/foto/dapur-peralatan-s.jpg 600w, assets/foto/dapur-peralatan.jpg 1200w" sizes="(min-width: 640px) 25vw, 50vw" alt="Air Fryer, Periuk dan Microwave" width="600" height="800" loading="lazy"><span class="cap"><span>11</span>Air Fryer, Periuk &amp; Microwave</span></button></li>
+      <li class="tall" data-c="tidur"><button data-src="assets/foto/koridor.jpg" data-cap="Bilik 02 &amp; 03"><img src="assets/foto/koridor-s.jpg" srcset="assets/foto/koridor-s.jpg 600w, assets/foto/koridor.jpg 1200w" sizes="(min-width: 640px) 25vw, 50vw" alt="Bilik 02 dan 03" width="600" height="800" loading="lazy"><span class="cap"><span>12</span>Bilik 02 &amp; 03</span></button></li>
+      <li data-c="tamu"><button data-src="assets/foto/ruang-tamu-sisi.jpg" data-cap="Sudut Ruang Tamu"><img src="assets/foto/ruang-tamu-sisi-s.jpg" srcset="assets/foto/ruang-tamu-sisi-s.jpg 600w, assets/foto/ruang-tamu-sisi.jpg 1200w" sizes="(min-width: 640px) 25vw, 50vw" alt="Sudut Ruang Tamu" width="600" height="800" loading="lazy"><span class="cap"><span>13</span>Sudut Ruang Tamu</span></button></li>
+      <li data-c="dapur"><button data-src="assets/foto/dapur-sinki.jpg" data-cap="Sinki &amp; Penapis Air Coway"><img src="assets/foto/dapur-sinki-s.jpg" srcset="assets/foto/dapur-sinki-s.jpg 600w, assets/foto/dapur-sinki.jpg 1200w" sizes="(min-width: 640px) 25vw, 50vw" alt="Sinki dan Penapis Air Coway" width="600" height="800" loading="lazy"><span class="cap"><span>14</span>Sinki &amp; Penapis Air Coway</span></button></li>
+      <li data-c="air"><button data-src="assets/foto/bilik-air.jpg" data-cap="Bilik Air"><img src="assets/foto/bilik-air-s.jpg" srcset="assets/foto/bilik-air-s.jpg 600w, assets/foto/bilik-air.jpg 1200w" sizes="(min-width: 640px) 25vw, 50vw" alt="Bilik Air" width="600" height="800" loading="lazy"><span class="cap"><span>15</span>Bilik Air</span></button></li>
     </ul>
   </div>
 </section>
 
 <!-- ================= 05 KEMUDAHAN ================= -->
-<section class="section amen on-navy" id="kemudahan" aria-labelledby="h-kemudahan">
+<section class="section amen on-dark" id="kemudahan" aria-labelledby="h-kemudahan">
   <div class="wrap">
     <div class="head rv">
       <div>
@@ -798,7 +812,7 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
         </div>
         <div class="dow" aria-hidden="true"><span>Ahd</span><span>Isn</span><span>Sel</span><span>Rab</span><span>Kha</span><span>Jum</span><span>Sab</span></div>
         <div class="days" id="calDays" role="grid" aria-label="Kalendar tarikh"></div>
-        <div class="legend"><span><i style="background:var(--navy-900)"></i>Pilihan anda</span><span><i style="background:var(--booked-bg)"></i>Sudah ditempah</span><span><i style="background:var(--gold)"></i>Hari ini</span></div>
+        <div class="legend"><span><i style="background:var(--onyx-900)"></i>Pilihan anda</span><span><i style="background:var(--booked-bg)"></i>Sudah ditempah</span><span><i style="background:var(--gold)"></i>Hari ini</span></div>
       </div>
       <aside class="summary rv" aria-live="polite">
         <h3>Ringkasan tempahan</h3>
@@ -830,7 +844,7 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
       <div class="map rv">
         <iframe title="Peta Residensi Adelia 3, Bangi Avenue" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3061.141225509072!2d101.80017769999999!3d2.9104324!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cdcf0011b4acad%3A0x3cc74007fb1e5e3f!2sResidensi%20Adelia%203%20Block%20C!5e1!3m2!1sen!2smy!4v1795316689372!5m2!1sen!2smy"></iframe>
       </div>
-      <div class="addr rv on-navy">
+      <div class="addr rv on-dark">
         <p class="eyebrow">Alamat</p>
         <address id="addrText">Residensi Adelia 3, Blok C,<br>Bangi Avenue, Kajang,<br>Selangor.</address>
         <p>Parkir 2 lot di aras 6, dalam bangunan yang sama.</p>
@@ -854,7 +868,7 @@ svg.crown, .ornament svg { fill: none; stroke: currentColor; stroke-linecap: rou
         </ol>
         <div class="help">
           <p>Sesat atau perlu bantuan?<small>WhatsApp kami, kami akan bantu tunjuk arah.</small></p>
-          <a class="btn btn-navy js-wa" href="#"><svg class="ico"><use href="#i-wa"/></svg>012-387 4004</a>
+          <a class="btn btn-dark js-wa" href="#"><svg class="ico"><use href="#i-wa"/></svg>012-387 4004</a>
         </div>
       </div>
       <div class="panel rv">
